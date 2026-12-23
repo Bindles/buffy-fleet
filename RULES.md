@@ -40,6 +40,6 @@ Written 2026-12-22 18:28 EST. The same text goes into C:\Project\buffy\RULES.md 
 5. Leader file: LEADER.md says which PC leads. heartbeat.py keeps its time fresh; check-leader.py says if the lead is asus, cold (older than 15 minutes) or another PC.
 
 ### Shutdown when out of work (added 2026-12-23)
-1. No idle machines. Work is the priority, and wasting electricity is not fine. If there is no safe work left and the PC is meant to stay idle (night mode, or the user is not using it), shut the PC down.
-2. Up to 1 hour of idle is fine, to see if a report or the next job comes in. After 1 hour with nothing to start, shut down, and say so in the report.
+1. No idle machines. If there is no safe work left and the PC is meant to stay idle (night mode, or the user is not using it), shut the PC down. Do not sit idle.
+2. If the last card or job ends and nothing in the queue can start without the user, shut down, and say so in the report.
 3. Never shut down while a chat is still running, while the user is using the PC, or while something needs the user's hands.
