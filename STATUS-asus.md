@@ -3,10 +3,11 @@
 Written by sync.ps1. Do not edit by hand; the next sync overwrites it.
 
 - machine: asus
-- local time: 2026-12-22T20:53:41-05:00
+- local time: 2026-12-22T20:57:03-05:00
 - heartbeat: 2026-12-22T20:29:13-05:00
 - current job: #2.
 - open PRs:
+  - https://github.com/eza-community/eza/pull/2021
   - https://github.com/sinatra/sinatra/pull/2222
   - https://github.com/meilisearch/meilisearch-ruby/pull/737
   - https://github.com/jekyll/jekyll/pull/10100
@@ -26,4 +27,3 @@ Written by sync.ps1. Do not edit by hand; the next sync overwrites it.
   - https://github.com/rails/rails/pull/60876
   - https://github.com/sinatra/sinatra/pull/2221
   - https://github.com/MaxBittker/rs-sdk/pull/140
-  - https://github.com/Bindles/memos-rs/pull/1
