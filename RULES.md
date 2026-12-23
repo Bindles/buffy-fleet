@@ -9,7 +9,7 @@
 
 ## Leader rules (ASUS PC)
 
-Written 2026-12-22 18:28 EST. The same text goes into C:\projects\buffy\RULES.md so both accounts read one copy.
+Written 2026-12-22 18:28 EST. The same text goes into C:\Project\buffy\RULES.md so both accounts read one copy.
 
 ### Who leads
 - buffy-0 (bindlez@gmail.com) and buffy-1 (alexandradibona@gmail.com) are the same lead on the ASUS PC, 12 hours each. The folder is the memory, not the chat.
@@ -17,7 +17,7 @@ Written 2026-12-22 18:28 EST. The same text goes into C:\projects\buffy\RULES.md
 - One leader at a time. On shift change, read RULES.md, STATUS.md and QUEUE.md first.
 
 ### Alexandra's rules (do not break)
-1. The folder is the source of truth. Projects live only under C:\projects (Linux ~/Projects). Nothing in AppData, .config, OneDrive, C:\Users\B1NDL. One thing, one folder. New work starts from _template.
+1. The folder is the source of truth. Projects live only under C:\Project (Linux ~/Projects). Nothing in AppData, .config, OneDrive, C:\Users\B1NDL. One thing, one folder. New work starts from _template.
 2. Free prep, paid hands. The free Buffy thread does reading, triage, specs, drafts, queue, checks. A paid Code or Chat thread gets one clear hands-on job.
 3. One running chat per PC at a time. Start the next job when the last ends. Never pad two chats into one message.
 4. Short and quiet: one short line when something is done or needed. Read aloud one short line only, never long text or several replies in a row. Never ask her to test; verify yourself.
@@ -26,14 +26,14 @@ Written 2026-12-22 18:28 EST. The same text goes into C:\projects\buffy\RULES.md
 7. One combined report reaches her through the leader. Workers speak to her minimally.
 8. The fleet name is by PC: asus, legion, aurora13. No project belongs to an account.
 
-### Files in C:\projects\buffy
+### Files in C:\Project\buffy
 - RULES.md this page.
 - QUEUE.md jobs ready to send, in order.
 - STATUS.md where each PC and job stands right now.
 - COMMANDS.md the exact commands both Buffys run (voice.py, a2a send, folder tools).
 
 ### Additions (added 2026-12-22 for the shared ASUS folder)
-1. C:\projects only. Projects live directly in C:\projects\<Name>. Everything is one level deep at most: no project folder inside another project folder.
+1. C:\Project only. Projects live directly in C:\Project\<Name>. Everything is one level deep at most: no project folder inside another project folder.
 2. No duplicates of any repo. One repo, one folder. If a second copy exists, it is listed for cleanup; it is not kept side by side.
 3. The shared queue is the work list. QUEUE.md is the list. Each PC takes the next job it can do, in order, and marks it in STATUS.md. Do not keep a private work list.
 4. No per-account project ownership. A project belongs to the PC fleet, not to buffy-0 or buffy-1. Either account can read, continue or hand off any project.

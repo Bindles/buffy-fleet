@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>buffdeck — rules</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<span class="brand">buffy fleet &middot; rules</span>
+<nav><a href="index.html">Fleet</a><a href="rules.html">Rules</a></nav>
+</div></header>
+<div class="hero"><div class="wrap">
+<div class="crumb"><a href="index.html">&larr; all projects</a> &middot; buffdeck</div>
+<div class="kicker">Roadmap &middot; buffdeck</div>
+<h1>buffdeck</h1>
+<p class="lede">finish the agentview door and the ONE slice next cards from TASKS.md and docs/ONE-KANBAN.md.</p>
+<div class="stats">
+<div class="stat"><b>0 / 8</b><span>cards landed</span></div>
+<div class="stat"><b>0 / 10 h</b><span>hours done</span></div>
+<div class="stat"><b>8</b><span>cards open</span></div>
+<div class="stat"><b>A1</b><span>current card</span></div>
+</div>
+</div></div>
+<section id="now"><div class="wrap">
+<div class="secno"><b>01</b> &mdash; Now</div>
+<h2>buffdeck &middot; A1</h2>
+<p class="sub">Top unchecked step: Read rules/RULES.md, then docs/AGENTVIEW.md &quot;Hooks for the next steps&quot; and the existing batch/report code in src/buffy_agent.rs.</p>
+<div class="card current">
+<span class="pill current">current card</span>
+<div class="id">A1</div>
+<h3>agentview step 9: batch plan and bug report Add `--batch --file plan.json` and `report-bug` to the agentview CLI.</h3>
+<p class="goal">Read <code>rules/RULES.md</code> and <code>rules/TASKS.md</code> first.</p>
+<ul class="steps"><li class="next">Read rules/RULES.md, then docs/AGENTVIEW.md &quot;Hooks for the next steps&quot; and the existing batch/report code in src/buffy_agent.rs.</li><li>Write the failing test for a batch plan file that runs two verbs in order.</li><li>Add `--batch --file plan.json` parsing and run loop.</li><li>Add the `report-bug` verb that appends one line to `&lt;loop&gt;/agent/bugs.jsonl`.</li><li>Test that a bad plan line refuses the whole batch and writes no ledger line.</li><li>Test that `report-bug` redacts secrets before the write.</li><li>Run `cargo test --bin buffdeck buffy_agent`.</li><li>Run `cargo fmt --check` and `cargo clippy --all-targets -- -D warnings`.</li><li>Update docs/AGENTVIEW.md with the two new verbs and the next step number.</li><li>Tick this card A1 in rules/ROADMAP.md and move card A2 steps into rules/TASKS.md.</li></ul>
+<div class="meta"><b>files:</b> src/buffy_agent.rs, docs/AGENTVIEW.md<br><b>done when:</b> `cargo test --bin buffdeck buffy_agent` passes with tests for a batch plan and a bug report line; docs/AGENTVIEW.md lists both verbs.</div>
+<div class="progress"><i style="width:0%"></i></div>
+<div class="meta" style="margin-top:10px">steps 0 / 10 done</div>
+</div>
+</div></section>
+<section id="open"><div class="wrap">
+<div class="secno"><b>02</b> &mdash; Open cards</div>
+<h2>8 cards still open.</h2>
+<p class="sub">One card at a time. The highlighted card is the one in rules/TASKS.md now.</p>
+<div class="grid"><article class="card current" id="card-A1">
+<span class="pill current">current card</span>
+<div class="id">A1</div>
+<h3>agentview step 9: batch plan and bug report Add `--batch --file plan.json` and `report-bug` to the agentview CLI.</h3>
+
+<div class="meta"><b>files:</b> src/buffy_agent.rs, docs/AGENTVIEW.md<br><b>done when:</b> `cargo test --bin buffdeck buffy_agent` passes with tests for a batch plan and a bug report line; docs/AGENTVIEW.md lists both verbs.</div>
+</article><article class="card open" id="card-A2">
+<span class="pill open">open</span>
+<div class="id">A2</div>
+<h3>agentview step 10: HTTP control routes Expose the agent snapshot and action verbs over token-auth HTTP.</h3>
+
+<div class="meta"><b>files:</b> src/buffy_agent.rs, src/control.rs, docs/AGENTVIEW.md<br><b>done when:</b> tests cover `GET /ctl/agent/view` and `POST /ctl/agent/do` with good and bad tokens; `cargo test --bin buffdeck` passes.</div>
+</article><article class="card open" id="card-A3">
+<span class="pill open">open</span>
+<div class="id">A3</div>
+<h3>agentview step 11: agent stats from the ledger Add `agent stats` and the Buffy guide section for the agent door.</h3>
+
+<div class="meta"><b>files:</b> src/buffy_agent.rs, docs/AGENTVIEW.md, README.md<br><b>done when:</b> `agent stats` prints counts from a temp ledger; `cargo test --bin buffdeck buffy_agent` passes.</div>
+</article><article class="card open" id="card-A4">
+<span class="pill open">open</span>
+<div class="id">A4</div>
+<h3>agentview step 12: click-free chat path Use `chat-send` with leases instead of `wake.py` for a confirmed send to a live chat.</h3>
+
+<div class="meta"><b>files:</b> src/buffy_agent.rs, docs/AGENTVIEW.md<br><b>done when:</b> a full send to a fake Freebuff inbox uses the outbox and a lease, with no wake.py call; agentview tests pass.</div>
+</article><article class="card open" id="card-B1">
+<span class="pill open">open</span>
+<div class="id">B1</div>
+<h3>FALL-WIRE-1: live picker and busy blocker in the tick Scan live CLI snapshots, apply the fallback policy, and write keys only when both Freebuff acks and auto_model_fallback are on.</h3>
+
+<div class="meta"><b>files:</b> src/app/tick/one.rs, src/app/tick/mod.rs, src/views_one/fallback.rs<br><b>done when:</b> planner tests cover throttle, hourly cap, blocklist, gates off, busy blocker and paid never chosen; clippy and fmt are clean.</div>
+</article><article class="card open" id="card-B2">
+<span class="pill open">open</span>
+<div class="id">B2</div>
+<h3>SLICE-REL-1: release build and user walk Close the running app, build the release, start it, and record the walk of the ONE slice checklist.</h3>
+
+<div class="meta"><b>files:</b> TASKS.md, scripts/dual-os-hotpush.ps1<br><b>done when:</b> the hotpush run exits 0 and the release window opens on HOME with 4 rail buttons; the numbers are recorded in TASKS.md.</div>
+</article><article class="card open" id="card-C1">
+<span class="pill open">open</span>
+<div class="id">C1</div>
+<h3>WB8b: OpenCode and Kilo live spike notes Run the provider spike for OpenCode and Kilo in a temp home and record dates, commands and limits.</h3>
+
+<div class="meta"><b>files:</b> docs/spikes/opencode.md, docs/spikes/kilo.md, docs/WORKBENCH-ROADMAP.md<br><b>done when:</b> both notes exist with checked date and URLs, and WORKBENCH-ROADMAP.md links them.</div>
+</article><article class="card open" id="card-C2">
+<span class="pill open">open</span>
+<div class="id">C2</div>
+<h3>Docs truth pass after the agentview work Update TASKS.md, AGENTVIEW.md and CHANGELOG.md so counts and verbs match the tree.</h3>
+
+<div class="meta"><b>files:</b> TASKS.md, docs/AGENTVIEW.md, CHANGELOG.md<br><b>done when:</b> `git diff --check` is clean and every agentview verb in the help text is in docs/AGENTVIEW.md.</div>
+</article></div>
+</div></section>
+<section id="tasks"><div class="wrap">
+<div class="secno"><b>04</b> &mdash; rules/TASKS.md</div>
+<h2>The short list.</h2>
+<div class="doc"><p>Now: A1 agentview step 9: batch plan and bug report</p>
+<ul>
+<li>[ ] Read rules/RULES.md, then docs/AGENTVIEW.md &quot;Hooks for the next steps&quot; and the existing batch/report code in src/buffy_agent.rs.</li>
+<li>[ ] Write the failing test for a batch plan file that runs two verbs in order.</li>
+<li>[ ] Add <code>--batch --file plan.json</code> parsing and run loop.</li>
+<li>[ ] Add the <code>report-bug</code> verb that appends one line to <code>&lt;loop&gt;/agent/bugs.jsonl</code>.</li>
+<li>[ ] Test that a bad plan line refuses the whole batch and writes no ledger line.</li>
+<li>[ ] Test that <code>report-bug</code> redacts secrets before the write.</li>
+<li>[ ] Run <code>cargo test --bin buffdeck buffy_agent</code>.</li>
+<li>[ ] Run <code>cargo fmt --check</code> and <code>cargo clippy --all-targets -- -D warnings</code>.</li>
+<li>[ ] Update docs/AGENTVIEW.md with the two new verbs and the next step number.</li>
+<li>[ ] Tick this card A1 in rules/ROADMAP.md and move card A2 steps into rules/TASKS.md.</li>
+</ul></div>
+</div></section>
+<section id="rules"><div class="wrap">
+<div class="secno"><b>05</b> &mdash; rules/RULES.md</div>
+<h2>How agents work here.</h2>
+<div class="doc"><h1>Rules for buffdeck</h1>
+<p>The spec is the project docs: README.md, AGENTS.md, CORE-SPEC.md, docs/AGENTVIEW.md, docs/ONE-KANBAN.md and docs/WORKBENCH-ROADMAP.md.</p>
+<ul>
+<li>Freecode first for work. Freebuff for planning, review and merges.</li>
+<li>Read rules/RULES.md and rules/TASKS.md first. Open ROADMAP.md only when a card ends.</li>
+<li>Do the top unchecked step in rules/TASKS.md, then tick it.</li>
+<li>Write the test before the code. Tests before every commit.</li>
+<li>Run the narrow check for the card (<code>cargo test --bin buffdeck &lt;filter&gt;</code>, fmt, clippy). State what was and was not run.</li>
+<li>Small commits, clear messages. Keep existing screens and behavior unless a card says otherwise.</li>
+<li>Never touch real <code>~/.config/freebuff-desktop</code>, <code>~/.config/manicode</code>, <code>~/.config/buffdeck</code>, <code>~/.local</code> or <code>~/.codex</code>. Use temp homes and fake binaries.</li>
+<li>No secrets in logs, docs, tests or commits.</li>
+<li>Do not invent scope. Ask when unsure.</li>
+<li>When a card&#x27;s acceptance tests pass, tick the card in ROADMAP.md and move the next card&#x27;s steps into TASKS.md.</li>
+</ul></div>
+</div></section>
+<section id="roadmap"><div class="wrap">
+<div class="secno"><b>06</b> &mdash; rules/ROADMAP.md</div>
+<h2>The full roadmap.</h2>
+<div class="doc"><h1>Roadmap: buffdeck</h1>
+<p>Goal: finish the agentview door and the ONE slice next cards from TASKS.md and docs/ONE-KANBAN.md.</p>
+<p>Hours: 0 of 10 done</p>
+<h2>Cards</h2>
+<ul>
+<li>[ ] A1 agentview step 9: batch plan and bug report</li>
+</ul>
+<p>Add <code>--batch --file plan.json</code> and <code>report-bug</code> to the agentview CLI.</p>
+<p>files: src/buffy_agent.rs, docs/AGENTVIEW.md</p>
+<p>done when: <code>cargo test --bin buffdeck buffy_agent</code> passes with tests for a batch plan and a bug report line; docs/AGENTVIEW.md lists both verbs.</p>
+<ul>
+<li>[ ] A2 agentview step 10: HTTP control routes</li>
+</ul>
+<p>Expose the agent snapshot and action verbs over token-auth HTTP.</p>
+<p>files: src/buffy_agent.rs, src/control.rs, docs/AGENTVIEW.md</p>
+<p>done when: tests cover <code>GET /ctl/agent/view</code> and <code>POST /ctl/agent/do</code> with good and bad tokens; <code>cargo test --bin buffdeck</code> passes.</p>
+<ul>
+<li>[ ] A3 agentview step 11: agent stats from the ledger</li>
+</ul>
+<p>Add <code>agent stats</code> and the Buffy guide section for the agent door.</p>
+<p>files: src/buffy_agent.rs, docs/AGENTVIEW.md, README.md</p>
+<p>done when: <code>agent stats</code> prints counts from a temp ledger; <code>cargo test --bin buffdeck buffy_agent</code> passes.</p>
+<ul>
+<li>[ ] A4 agentview step 12: click-free chat path</li>
+</ul>
+<p>Use <code>chat-send</code> with leases instead of <code>wake.py</code> for a confirmed send to a live chat.</p>
+<p>files: src/buffy_agent.rs, docs/AGENTVIEW.md</p>
+<p>done when: a full send to a fake Freebuff inbox uses the outbox and a lease, with no wake.py call; agentview tests pass.</p>
+<ul>
+<li>[ ] B1 FALL-WIRE-1: live picker and busy blocker in the tick</li>
+</ul>
+<p>Scan live CLI snapshots, apply the fallback policy, and write keys only when both Freebuff acks and auto_model_fallback are on.</p>
+<p>files: src/app/tick/one.rs, src/app/tick/mod.rs, src/views_one/fallback.rs</p>
+<p>done when: planner tests cover throttle, hourly cap, blocklist, gates off, busy blocker and paid never chosen; clippy and fmt are clean.</p>
+<ul>
+<li>[ ] B2 SLICE-REL-1: release build and user walk</li>
+</ul>
+<p>Close the running app, build the release, start it, and record the walk of the ONE slice checklist.</p>
+<p>files: TASKS.md, scripts/dual-os-hotpush.ps1</p>
+<p>done when: the hotpush run exits 0 and the release window opens on HOME with 4 rail buttons; the numbers are recorded in TASKS.md.</p>
+<ul>
+<li>[ ] C1 WB8b: OpenCode and Kilo live spike notes</li>
+</ul>
+<p>Run the provider spike for OpenCode and Kilo in a temp home and record dates, commands and limits.</p>
+<p>files: docs/spikes/opencode.md, docs/spikes/kilo.md, docs/WORKBENCH-ROADMAP.md</p>
+<p>done when: both notes exist with checked date and URLs, and WORKBENCH-ROADMAP.md links them.</p>
+<ul>
+<li>[ ] C2 Docs truth pass after the agentview work</li>
+</ul>
+<p>Update TASKS.md, AGENTVIEW.md and CHANGELOG.md so counts and verbs match the tree.</p>
+<p>files: TASKS.md, docs/AGENTVIEW.md, CHANGELOG.md</p>
+<p>done when: <code>git diff --check</code> is clean and every agentview verb in the help text is in docs/AGENTVIEW.md.</p></div>
+</div></section>
+<footer><div class="wrap">Built by rules_site.py from each project's rules/ folder. Do not edit rules-site/ by hand.</div></footer>
+</body>
+</html>

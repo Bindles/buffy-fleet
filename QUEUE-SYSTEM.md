@@ -43,7 +43,7 @@ The fleet job queue is one file, `jobs.json`, plus a small runner, `queue_run.py
 | --- | --- |
 | `id` | Short job id, `j-N`. |
 | `title` | One line job name. |
-| `project` | Repo or project name under `C:\projects`, or a full path. |
+| `project` | Repo or project name under `C:\Project`, or a full path. |
 | `kind` | `open_source`, `night_project` or `infra`. |
 | `prompt` | Task text sent to freecode. |
 | `state` | `open`, `running`, `done`, `failed` or `blocked`. |
@@ -62,7 +62,7 @@ The fleet job queue is one file, `jobs.json`, plus a small runner, `queue_run.py
 
 ## Commands
 
-Run from the fleet folder (`C:\projects\buffy`). Every command accepts `--dir DIR` to use another folder, `--no-git` to write files only, and `--no-push` to commit without pushing. By default changes to `jobs.json` and `QUEUE.md` are committed and pushed.
+Run from the fleet folder (`C:\Project\buffy`). Every command accepts `--dir DIR` to use another folder, `--no-git` to write files only, and `--no-push` to commit without pushing. By default changes to `jobs.json` and `QUEUE.md` are committed and pushed.
 
 ```bash
 python queue_run.py add --title "Fix issue 12" --project myrepo --kind open_source --prompt "Fix issue 12 and open a PR"
@@ -83,7 +83,7 @@ python queue_run.py status
 ## How to add a job
 
 ```bash
-python C:\projects\buffy\queue_run.py add \
+python C:\Project\buffy\queue_run.py add \
   --title "Short job name" \
   --project projmap \
   --kind night_project \
@@ -100,7 +100,7 @@ python C:\projects\buffy\queue_run.py add \
 Register (not registered yet):
 
 ```powershell
-schtasks /Create /TN "BuffyQueueWatch" /SC MINUTE /MO 5 /TR "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\projects\buffy\queue_watch.ps1" /F
+schtasks /Create /TN "BuffyQueueWatch" /SC MINUTE /MO 5 /TR "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Project\buffy\queue_watch.ps1" /F
 ```
 
 Check, run once now, or remove:
@@ -114,7 +114,7 @@ schtasks /Delete /TN "BuffyQueueWatch" /F
 ## Self-check
 
 ```bash
-python C:\projects\buffy\queue_test.py
+python C:\Project\buffy\queue_test.py
 ```
 
 Runs on a temp folder. No real `STATE.json` or `jobs.json` is touched. Covers add and list, both caps, start claims once, finish frees the slot, night mode blocks `open_source`, and `QUEUE.md` stays in sync.

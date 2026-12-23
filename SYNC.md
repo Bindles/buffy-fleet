@@ -21,7 +21,7 @@ It uses only git, plain files and the mailbox. It does not touch apps, settings 
 
 | Setting | Windows (ASUS) | Linux |
 | --- | --- | --- |
-| Fleet repo (`FLEET_REPO`) | folder of `sync.ps1` = `C:\projects\buffy` | folder of `sync.sh` = the clone, e.g. `~/projects/buffy` |
+| Fleet repo (`FLEET_REPO`) | folder of `sync.ps1` = `C:\Project\buffy` | folder of `sync.sh` = the clone, e.g. `~/projects/buffy` |
 | Mailbox (`FLEET_MAILBOX`) | `%USERPROFILE%\agent2agent` (`C:\Users\B1NDL\agent2agent`) | `$A2A_HUB`, else `~/agent2agent`, else `~/Projects/agent2agent` |
 | Machine (`FLEET_MACHINE`) | host name up to the first `-`, lower case (`ASUS-TUF-Z790` -> `asus`) | same (`legion-...` -> `legion`) |
 | Current job (`FLEET_JOB`) | `Next job:` in `QUEUE.md` | same |
@@ -35,7 +35,7 @@ Set `FLEET_MACHINE=legion` (or `aurora13`) in the timer environment when the hos
 Windows (PowerShell or Git Bash):
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\projects\buffy\sync.ps1
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Project\buffy\sync.ps1
 ```
 
 Linux:
@@ -60,7 +60,7 @@ pushed: yes
 Register the task (one line, cmd or PowerShell):
 
 ```powershell
-schtasks /Create /TN "BuffyFleetSync" /SC MINUTE /MO 5 /TR "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\projects\buffy\sync.ps1" /F
+schtasks /Create /TN "BuffyFleetSync" /SC MINUTE /MO 5 /TR "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Project\buffy\sync.ps1" /F
 ```
 
 Check, run once now, or remove:

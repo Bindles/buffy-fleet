@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iron — rules</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<span class="brand">buffy fleet &middot; rules</span>
+<nav><a href="index.html">Fleet</a><a href="rules.html">Rules</a></nav>
+</div></header>
+<div class="hero"><div class="wrap">
+<div class="crumb"><a href="index.html">&larr; all projects</a> &middot; iron</div>
+<div class="kicker">Roadmap &middot; iron</div>
+<h1>iron</h1>
+<p class="lede">take small slices from the open 1.0 battery cards in KANBAN.md, one tested slice at a time.</p>
+<div class="stats">
+<div class="stat"><b>0 / 8</b><span>cards landed</span></div>
+<div class="stat"><b>0 / 10 h</b><span>hours done</span></div>
+<div class="stat"><b>8</b><span>cards open</span></div>
+<div class="stat"><b>A1</b><span>current card</span></div>
+</div>
+</div></div>
+<section id="now"><div class="wrap">
+<div class="secno"><b>01</b> &mdash; Now</div>
+<h2>iron &middot; A1</h2>
+<p class="sub">Top unchecked step: Read rules/RULES.md, KANBAN.md card AUTH-10 and the auth view code in crates/iron-auth-core/src/page.rs and crates/iron-cli/src/auth_views.rs.</p>
+<div class="card current">
+<span class="pill current">current card</span>
+<div class="id">A1</div>
+<h3>AUTH-10: auth view template override seam Let a generated auth view override the built-in login page through one template seam.</h3>
+<p class="goal">Read <code>rules/RULES.md</code> and <code>rules/TASKS.md</code> first.</p>
+<ul class="steps"><li class="next">Read rules/RULES.md, KANBAN.md card AUTH-10 and the auth view code in crates/iron-auth-core/src/page.rs and crates/iron-cli/src/auth_views.rs.</li><li>Find the built-in login page render path.</li><li>Add the template lookup seam that checks for a generated view before the built-in page.</li><li>Add a fixture generated login view in a temp folder.</li><li>Write the failing test: generated view text appears in the rendered login response.</li><li>Add the test that no generated view falls back to the built-in page.</li><li>Run `cargo test -p iron-auth-core` and `cargo test -p iron-cli auth_views`.</li><li>Run `cargo fmt --check` on the changed crates.</li><li>Tick this card A1 in rules/ROADMAP.md and move card A2 steps into rules/TASKS.md.</li></ul>
+<div class="meta"><b>files:</b> crates/iron-auth-core/src/page.rs, crates/iron-cli/src/auth_views.rs<br><b>done when:</b> a test shows a generated login view replaces the built-in page; `cargo test -p iron-auth-core` and `cargo test -p iron-cli auth_views` pass.</div>
+<div class="progress"><i style="width:0%"></i></div>
+<div class="meta" style="margin-top:10px">steps 0 / 9 done</div>
+</div>
+</div></section>
+<section id="open"><div class="wrap">
+<div class="secno"><b>02</b> &mdash; Open cards</div>
+<h2>8 cards still open.</h2>
+<p class="sub">One card at a time. The highlighted card is the one in rules/TASKS.md now.</p>
+<div class="grid"><article class="card current" id="card-A1">
+<span class="pill current">current card</span>
+<div class="id">A1</div>
+<h3>AUTH-10: auth view template override seam Let a generated auth view override the built-in login page through one template seam.</h3>
+
+<div class="meta"><b>files:</b> crates/iron-auth-core/src/page.rs, crates/iron-cli/src/auth_views.rs<br><b>done when:</b> a test shows a generated login view replaces the built-in page; `cargo test -p iron-auth-core` and `cargo test -p iron-cli auth_views` pass.</div>
+</article><article class="card open" id="card-A2">
+<span class="pill open">open</span>
+<div class="id">A2</div>
+<h3>AUTH-11: auth mail HTML and text parts Send auth mail with an HTML part and a plain text part and translated subjects.</h3>
+
+<div class="meta"><b>files:</b> crates/iron-auth-core/src/mailer.rs, crates/iron-auth/templates/auth/, crates/iron-i18n/<br><b>done when:</b> a test proves both parts are present, values are escaped, and missing translation falls back to English; cargo test passes.</div>
+</article><article class="card open" id="card-A3">
+<span class="pill open">open</span>
+<div class="id">A3</div>
+<h3>I-24: job adapter survives restart Persist a queued job in the store adapter and load it after a new adapter instance starts.</h3>
+
+<div class="meta"><b>files:</b> crates/iron-jobs/src/<br><b>done when:</b> a test enqueues a job, drops the adapter, opens a new one and runs the job once; `cargo test -p iron-jobs` passes.</div>
+</article><article class="card open" id="card-A4">
+<span class="pill open">open</span>
+<div class="id">A4</div>
+<h3>B-02: cron parser and next run Add a cron expression parser and next-run time with time zone input.</h3>
+
+<div class="meta"><b>files:</b> crates/iron-schedule/src/ (new crate)<br><b>done when:</b> tests cover `* * * * *`, a fixed minute, and a DST or time zone case; `cargo test -p iron-schedule` passes.</div>
+</article><article class="card open" id="card-A5">
+<span class="pill open">open</span>
+<div class="id">A5</div>
+<h3>ST-01: S3 storage adapter trait methods Implement upload, read and delete for the S3 storage adapter against a fake local endpoint or fixture.</h3>
+
+<div class="meta"><b>files:</b> crates/iron-storage/src/s3.rs<br><b>done when:</b> tests prove upload, read and delete round trip and a missing key returns a clear error; `cargo test -p iron-storage` passes.</div>
+</article><article class="card open" id="card-A6">
+<span class="pill open">open</span>
+<div class="id">A6</div>
+<h3>O-01: ORM association, validation and callback together Prove one model with a validation, a callback and a parent association works through save and load.</h3>
+
+<div class="meta"><b>files:</b> crates/iron-orm/src/, conformance/orm/<br><b>done when:</b> a test saves a valid row, refuses an invalid row, fires the callback once and loads the parent; `cargo test -p iron-orm` passes.</div>
+</article><article class="card open" id="card-A7">
+<span class="pill open">open</span>
+<div class="id">A7</div>
+<h3>ORM-03: connection pool exhaustion error Make pool exhaustion return an explicit error and prove one slow query does not block other pooled connections.</h3>
+
+<div class="meta"><b>files:</b> crates/iron-orm/src/<br><b>done when:</b> tests with a pool of 2 show the third checkout errors clearly and a second connection still completes; `cargo test -p iron-orm` passes.</div>
+</article><article class="card open" id="card-A8">
+<span class="pill open">open</span>
+<div class="id">A8</div>
+<h3>CONFORMANCE: keep the iron host at 35/35 Run the conformance host after the battery slices and record the counts.</h3>
+
+<div class="meta"><b>files:</b> conformance/, KANBAN.md<br><b>done when:</b> the host run passes 35/35 with `--level all` and KANBAN.md records the command and date.</div>
+</article></div>
+</div></section>
+<section id="tasks"><div class="wrap">
+<div class="secno"><b>04</b> &mdash; rules/TASKS.md</div>
+<h2>The short list.</h2>
+<div class="doc"><p>Now: A1 AUTH-10: auth view template override seam</p>
+<ul>
+<li>[ ] Read rules/RULES.md, KANBAN.md card AUTH-10 and the auth view code in crates/iron-auth-core/src/page.rs and crates/iron-cli/src/auth_views.rs.</li>
+<li>[ ] Find the built-in login page render path.</li>
+<li>[ ] Add the template lookup seam that checks for a generated view before the built-in page.</li>
+<li>[ ] Add a fixture generated login view in a temp folder.</li>
+<li>[ ] Write the failing test: generated view text appears in the rendered login response.</li>
+<li>[ ] Add the test that no generated view falls back to the built-in page.</li>
+<li>[ ] Run <code>cargo test -p iron-auth-core</code> and <code>cargo test -p iron-cli auth_views</code>.</li>
+<li>[ ] Run <code>cargo fmt --check</code> on the changed crates.</li>
+<li>[ ] Tick this card A1 in rules/ROADMAP.md and move card A2 steps into rules/TASKS.md.</li>
+</ul></div>
+</div></section>
+<section id="rules"><div class="wrap">
+<div class="secno"><b>05</b> &mdash; rules/RULES.md</div>
+<h2>How agents work here.</h2>
+<div class="doc"><h1>Rules for iron</h1>
+<p>The spec is README.md, DOCTRINE.md, CONFORMANCE.md, PORTING.md and KANBAN.md.</p>
+<ul>
+<li>Freecode first for work. Freebuff for planning, review and merges.</li>
+<li>Read rules/RULES.md and rules/TASKS.md first. Open ROADMAP.md only when a card ends.</li>
+<li>Do the top unchecked step in rules/TASKS.md, then tick it.</li>
+<li>Tests before commit. Run the smallest crate check that proves the card, then fmt and clippy on changed crates.</li>
+<li>One owner per file. No new dependency without a stated reason in the card.</li>
+<li>State the command and exit code. A claim is not a result.</li>
+<li>Small commits. Do not invent scope. Ask when unsure.</li>
+<li>When a card&#x27;s acceptance tests pass, tick the card in ROADMAP.md and move the next card&#x27;s steps into TASKS.md.</li>
+</ul></div>
+</div></section>
+<section id="roadmap"><div class="wrap">
+<div class="secno"><b>06</b> &mdash; rules/ROADMAP.md</div>
+<h2>The full roadmap.</h2>
+<div class="doc"><h1>Roadmap: iron</h1>
+<p>Goal: take small slices from the open 1.0 battery cards in KANBAN.md, one tested slice at a time.</p>
+<p>Hours: 0 of 10 done</p>
+<h2>Cards</h2>
+<ul>
+<li>[ ] A1 AUTH-10: auth view template override seam</li>
+</ul>
+<p>Let a generated auth view override the built-in login page through one template seam.</p>
+<p>files: crates/iron-auth-core/src/page.rs, crates/iron-cli/src/auth_views.rs</p>
+<p>done when: a test shows a generated login view replaces the built-in page; <code>cargo test -p iron-auth-core</code> and <code>cargo test -p iron-cli auth_views</code> pass.</p>
+<ul>
+<li>[ ] A2 AUTH-11: auth mail HTML and text parts</li>
+</ul>
+<p>Send auth mail with an HTML part and a plain text part and translated subjects.</p>
+<p>files: crates/iron-auth-core/src/mailer.rs, crates/iron-auth/templates/auth/, crates/iron-i18n/</p>
+<p>done when: a test proves both parts are present, values are escaped, and missing translation falls back to English; cargo test passes.</p>
+<ul>
+<li>[ ] A3 I-24: job adapter survives restart</li>
+</ul>
+<p>Persist a queued job in the store adapter and load it after a new adapter instance starts.</p>
+<p>files: crates/iron-jobs/src/</p>
+<p>done when: a test enqueues a job, drops the adapter, opens a new one and runs the job once; <code>cargo test -p iron-jobs</code> passes.</p>
+<ul>
+<li>[ ] A4 B-02: cron parser and next run</li>
+</ul>
+<p>Add a cron expression parser and next-run time with time zone input.</p>
+<p>files: crates/iron-schedule/src/ (new crate)</p>
+<p>done when: tests cover <code>* * * * *</code>, a fixed minute, and a DST or time zone case; <code>cargo test -p iron-schedule</code> passes.</p>
+<ul>
+<li>[ ] A5 ST-01: S3 storage adapter trait methods</li>
+</ul>
+<p>Implement upload, read and delete for the S3 storage adapter against a fake local endpoint or fixture.</p>
+<p>files: crates/iron-storage/src/s3.rs</p>
+<p>done when: tests prove upload, read and delete round trip and a missing key returns a clear error; <code>cargo test -p iron-storage</code> passes.</p>
+<ul>
+<li>[ ] A6 O-01: ORM association, validation and callback together</li>
+</ul>
+<p>Prove one model with a validation, a callback and a parent association works through save and load.</p>
+<p>files: crates/iron-orm/src/, conformance/orm/</p>
+<p>done when: a test saves a valid row, refuses an invalid row, fires the callback once and loads the parent; <code>cargo test -p iron-orm</code> passes.</p>
+<ul>
+<li>[ ] A7 ORM-03: connection pool exhaustion error</li>
+</ul>
+<p>Make pool exhaustion return an explicit error and prove one slow query does not block other pooled connections.</p>
+<p>files: crates/iron-orm/src/</p>
+<p>done when: tests with a pool of 2 show the third checkout errors clearly and a second connection still completes; <code>cargo test -p iron-orm</code> passes.</p>
+<ul>
+<li>[ ] A8 CONFORMANCE: keep the iron host at 35/35</li>
+</ul>
+<p>Run the conformance host after the battery slices and record the counts.</p>
+<p>files: conformance/, KANBAN.md</p>
+<p>done when: the host run passes 35/35 with <code>--level all</code> and KANBAN.md records the command and date.</p></div>
+</div></section>
+<footer><div class="wrap">Built by rules_site.py from each project's rules/ folder. Do not edit rules-site/ by hand.</div></footer>
+</body>
+</html>

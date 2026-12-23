@@ -67,4 +67,4 @@ Read this file and `RULES.md` before any work.
 
 ## 7. Fleet folder layout
 
-See `FLEET.md`. Fleet folder is `C:\projects\buffy` on Windows and `~/projects/buffy` on Linux.
+See `FLEET.md`. Fleet folder is `C:\Project\buffy` on Windows and `~/projects/buffy` on Linux.

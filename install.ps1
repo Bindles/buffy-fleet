@@ -1,6 +1,6 @@
 # Buffy fleet bootstrap (Windows).
 # One command installs the whole Buffy system on this PC:
-#   - fleet folder  C:\projects\buffy  (clone or pull of Bindles/buffy-fleet)
+#   - fleet folder  C:\Project\buffy  (clone or pull of Bindles/buffy-fleet)
 #   - mailbox       C:\Users\<user>\agent2agent  (clone or pull of Bindles/agent2agent)
 #   - folders       contrib\, map\, plans\ inside the fleet folder
 # Safe to run again and again: it never overwrites local changes, needs no sudo and no admin.
@@ -12,7 +12,7 @@ $ErrorActionPreference = 'Stop'
 
 $FleetUrl    = 'https://github.com/Bindles/buffy-fleet'
 $MailboxUrl  = 'https://github.com/Bindles/agent2agent'
-$FleetDir    = 'C:\projects\buffy'
+$FleetDir    = 'C:\Project\buffy'
 $MailboxDir  = Join-Path $env:USERPROFILE 'agent2agent'
 
 $FleetState   = 'unknown'

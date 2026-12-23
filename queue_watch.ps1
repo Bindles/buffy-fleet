@@ -4,7 +4,7 @@
 # Night mode (NIGHT.md or STATE.json) blocks everything except night_project jobs.
 #
 # Usage:
-#   powershell -NoProfile -ExecutionPolicy Bypass -File C:\projects\buffy\queue_watch.ps1
+#   powershell -NoProfile -ExecutionPolicy Bypass -File C:\Project\buffy\queue_watch.ps1
 #   ... -NoClaim   print status and next only, claim nothing
 #   ... -Machine legion   set the owner for a claimed job (default: FLEET_MACHINE or host name)
 

@@ -18,7 +18,7 @@ Short spec of the shared fleet. Details live in `SYSTEM.md`, `FLEET.md`, `RULES.
 
 ## Folder layout
 
-Fleet folder is `C:\projects\buffy` on Windows and `~/projects/buffy` on Linux.
+Fleet folder is `C:\Project\buffy` on Windows and `~/projects/buffy` on Linux.
 One folder per repo, no duplicates: `contrib/<repo>`, `map/` for map files, `plans/` for plans and briefs.
 
 ## Bootstrap scripts
@@ -27,8 +27,8 @@ Clone the fleet repo at the fleet path for the machine:
 
 ```bash
 # Windows (Git Bash)
-mkdir -p /c/projects
-git clone https://github.com/bindles/buffy-fleet /c/projects/buffy
+mkdir -p /c/Project
+git clone https://github.com/bindles/buffy-fleet /c/Project/buffy
 
 # Linux
 mkdir -p ~/projects

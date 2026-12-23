@@ -39,7 +39,7 @@ KINDS = ("open_source", "night_project", "infra")
 STATES = ("open", "running", "done", "failed", "blocked")
 MAX_RUNNING = 3
 MAX_OPEN_SOURCE = 1
-DEFAULT_PROJECTS_ROOT = r"C:\projects"
+DEFAULT_PROJECTS_ROOT = r"C:\Project"
 
 JOB_FIELDS = [
     "id", "title", "project", "kind", "prompt", "state",

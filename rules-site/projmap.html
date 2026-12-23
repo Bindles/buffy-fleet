@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>projmap — rules</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<span class="brand">buffy fleet &middot; rules</span>
+<nav><a href="index.html">Fleet</a><a href="rules.html">Rules</a></nav>
+</div></header>
+<div class="hero"><div class="wrap">
+<div class="crumb"><a href="index.html">&larr; all projects</a> &middot; projmap</div>
+<div class="kicker">Roadmap &middot; projmap</div>
+<h1>projmap</h1>
+<p class="lede">harden the Windows ProjMap app described in projmap-win/README.md with tests and honest docs.</p>
+<div class="stats">
+<div class="stat"><b>0 / 8</b><span>cards landed</span></div>
+<div class="stat"><b>0 / 10 h</b><span>hours done</span></div>
+<div class="stat"><b>8</b><span>cards open</span></div>
+<div class="stat"><b>A1</b><span>current card</span></div>
+</div>
+</div></div>
+<section id="now"><div class="wrap">
+<div class="secno"><b>01</b> &mdash; Now</div>
+<h2>projmap &middot; A1</h2>
+<p class="sub">Top unchecked step: Read rules/RULES.md and projmap-win/README.md section &quot;Where BuffDeck looks for ProjMap (Windows)&quot;.</p>
+<div class="card current">
+<span class="pill current">current card</span>
+<div class="id">A1</div>
+<h3>Binary discovery tests Cover the Windows lookup order: env vars, PATH, next to buffdeck.exe, then the user Projects folder.</h3>
+<p class="goal">Read <code>rules/RULES.md</code> and <code>rules/TASKS.md</code> first.</p>
+<ul class="steps"><li class="next">Read rules/RULES.md and projmap-win/README.md section &quot;Where BuffDeck looks for ProjMap (Windows)&quot;.</li><li>Find the lookup function in projmap-win/src/main.rs.</li><li>Extract the lookup order into a pure helper that takes env values and candidate paths, if it is not already.</li><li>Add temp-folder tests for BUFFDECK_PROJMAP_BIN and PROJMAP_BIN.</li><li>Add tests for PATH, next to the binary, and the user Projects fallback order.</li><li>Add a test that a missing file falls through to the next candidate.</li><li>Run `cargo test --manifest-path projmap-win/Cargo.toml`.</li><li>Run `cargo fmt --manifest-path projmap-win/Cargo.toml --check`.</li><li>Tick this card A1 in rules/ROADMAP.md and move card A2 steps into rules/TASKS.md.</li></ul>
+<div class="meta"><b>files:</b> projmap-win/src/main.rs, projmap-win/README.md<br><b>done when:</b> tests cover each lookup step with temp folders and fake paths; `cargo test --manifest-path projmap-win/Cargo.toml` passes.</div>
+<div class="progress"><i style="width:0%"></i></div>
+<div class="meta" style="margin-top:10px">steps 0 / 9 done</div>
+</div>
+</div></section>
+<section id="open"><div class="wrap">
+<div class="secno"><b>02</b> &mdash; Open cards</div>
+<h2>8 cards still open.</h2>
+<p class="sub">One card at a time. The highlighted card is the one in rules/TASKS.md now.</p>
+<div class="grid"><article class="card current" id="card-A1">
+<span class="pill current">current card</span>
+<div class="id">A1</div>
+<h3>Binary discovery tests Cover the Windows lookup order: env vars, PATH, next to buffdeck.exe, then the user Projects folder.</h3>
+
+<div class="meta"><b>files:</b> projmap-win/src/main.rs, projmap-win/README.md<br><b>done when:</b> tests cover each lookup step with temp folders and fake paths; `cargo test --manifest-path projmap-win/Cargo.toml` passes.</div>
+</article><article class="card open" id="card-A2">
+<span class="pill open">open</span>
+<div class="id">A2</div>
+<h3>Launch and focus parsing tests Test the `tasklist` CSV parse and the window title check used to restore and focus ProjMap.</h3>
+
+<div class="meta"><b>files:</b> projmap-win/src/main.rs<br><b>done when:</b> tests cover a running process with a ProjMap window, one without, and malformed CSV; cargo test passes.</div>
+</article><article class="card open" id="card-A3">
+<span class="pill open">open</span>
+<div class="id">A3</div>
+<h3>Project actions with quoted paths Verify New Freebuff chat and Terminal here use `wt.exe` first and the `cmd.exe` fallback with paths that contain spaces.</h3>
+
+<div class="meta"><b>files:</b> projmap-win/src/main.rs<br><b>done when:</b> tests prove every path token is passed as its own argument and the fallback string is quoted correctly.</div>
+</article><article class="card open" id="card-A4">
+<span class="pill open">open</span>
+<div class="id">A4</div>
+<h3>Open folder and Open GitHub Check Explorer gets one quoted argument and GitHub links have no query string.</h3>
+
+<div class="meta"><b>files:</b> projmap-win/src/main.rs<br><b>done when:</b> tests cover a folder with spaces and a normalised https GitHub link.</div>
+</article><article class="card open" id="card-A5">
+<span class="pill open">open</span>
+<div class="id">A5</div>
+<h3>Freebuff state path candidates Cover the read-only state path order: override env var, `.config\freebuff-desktop`, APPDATA, Electron userData.</h3>
+
+<div class="meta"><b>files:</b> projmap-win/src/main.rs<br><b>done when:</b> tests cover each candidate, the `.bak` fallback, and an empty AppData folder that must not win.</div>
+</article><article class="card open" id="card-A6">
+<span class="pill open">open</span>
+<div class="id">A6</div>
+<h3>Freebuff state local-projects scan Check the tab reads local-projects next to the chosen state file and skips broken JSON without a crash.</h3>
+
+<div class="meta"><b>files:</b> projmap-win/src/main.rs, projmap-win/src/projects.rs<br><b>done when:</b> tests load a temp state file with local projects and one with corrupt JSON.</div>
+</article><article class="card open" id="card-A7">
+<span class="pill open">open</span>
+<div class="id">A7</div>
+<h3>Stats and project checks Cover the README.md, AGENTS.md and TODO.md checks and git status read used by the project list.</h3>
+
+<div class="meta"><b>files:</b> projmap-win/src/projects.rs, projmap-win/src/stats.rs<br><b>done when:</b> tests cover a folder with all markers, a folder with none, and a non-git folder.</div>
+</article><article class="card open" id="card-A8">
+<span class="pill open">open</span>
+<div class="id">A8</div>
+<h3>README truth pass Make the README build, test and lookup notes match the code and tests.</h3>
+
+<div class="meta"><b>files:</b> projmap-win/README.md<br><b>done when:</b> the README commands run clean and every lookup step in the text has a matching test.</div>
+</article></div>
+</div></section>
+<section id="tasks"><div class="wrap">
+<div class="secno"><b>04</b> &mdash; rules/TASKS.md</div>
+<h2>The short list.</h2>
+<div class="doc"><p>Now: A1 Binary discovery tests</p>
+<ul>
+<li>[ ] Read rules/RULES.md and projmap-win/README.md section &quot;Where BuffDeck looks for ProjMap (Windows)&quot;.</li>
+<li>[ ] Find the lookup function in projmap-win/src/main.rs.</li>
+<li>[ ] Extract the lookup order into a pure helper that takes env values and candidate paths, if it is not already.</li>
+<li>[ ] Add temp-folder tests for BUFFDECK_PROJMAP_BIN and PROJMAP_BIN.</li>
+<li>[ ] Add tests for PATH, next to the binary, and the user Projects fallback order.</li>
+<li>[ ] Add a test that a missing file falls through to the next candidate.</li>
+<li>[ ] Run <code>cargo test --manifest-path projmap-win/Cargo.toml</code>.</li>
+<li>[ ] Run <code>cargo fmt --manifest-path projmap-win/Cargo.toml --check</code>.</li>
+<li>[ ] Tick this card A1 in rules/ROADMAP.md and move card A2 steps into rules/TASKS.md.</li>
+</ul></div>
+</div></section>
+<section id="rules"><div class="wrap">
+<div class="secno"><b>05</b> &mdash; rules/RULES.md</div>
+<h2>How agents work here.</h2>
+<div class="doc"><h1>Rules for projmap</h1>
+<p>The spec is projmap-win/README.md. ProjMap is a separate app; it lives inside the buffdeck repo folder.</p>
+<ul>
+<li>Freecode first for work. Freebuff for planning, review and merges.</li>
+<li>Read rules/RULES.md and rules/TASKS.md first. Open ROADMAP.md only when a card ends.</li>
+<li>Do the top unchecked step in rules/TASKS.md, then tick it.</li>
+<li>Tests before commit. Run <code>cargo test --manifest-path projmap-win/Cargo.toml</code> and fmt.</li>
+<li>Do not start a visible ProjMap window in tests. Use temp folders and fake process output.</li>
+<li>Small commits. Do not touch BuffDeck source unless a card says so.</li>
+<li>No new dependency unless the card states why.</li>
+<li>Do not invent scope. Ask when unsure.</li>
+<li>When a card&#x27;s acceptance tests pass, tick the card in ROADMAP.md and move the next card&#x27;s steps into TASKS.md.</li>
+</ul></div>
+</div></section>
+<section id="roadmap"><div class="wrap">
+<div class="secno"><b>06</b> &mdash; rules/ROADMAP.md</div>
+<h2>The full roadmap.</h2>
+<div class="doc"><h1>Roadmap: projmap</h1>
+<p>Goal: harden the Windows ProjMap app described in projmap-win/README.md with tests and honest docs.</p>
+<p>Hours: 0 of 10 done</p>
+<h2>Cards</h2>
+<ul>
+<li>[ ] A1 Binary discovery tests</li>
+</ul>
+<p>Cover the Windows lookup order: env vars, PATH, next to buffdeck.exe, then the user Projects folder.</p>
+<p>files: projmap-win/src/main.rs, projmap-win/README.md</p>
+<p>done when: tests cover each lookup step with temp folders and fake paths; <code>cargo test --manifest-path projmap-win/Cargo.toml</code> passes.</p>
+<ul>
+<li>[ ] A2 Launch and focus parsing tests</li>
+</ul>
+<p>Test the <code>tasklist</code> CSV parse and the window title check used to restore and focus ProjMap.</p>
+<p>files: projmap-win/src/main.rs</p>
+<p>done when: tests cover a running process with a ProjMap window, one without, and malformed CSV; cargo test passes.</p>
+<ul>
+<li>[ ] A3 Project actions with quoted paths</li>
+</ul>
+<p>Verify New Freebuff chat and Terminal here use <code>wt.exe</code> first and the <code>cmd.exe</code> fallback with paths that contain spaces.</p>
+<p>files: projmap-win/src/main.rs</p>
+<p>done when: tests prove every path token is passed as its own argument and the fallback string is quoted correctly.</p>
+<ul>
+<li>[ ] A4 Open folder and Open GitHub</li>
+</ul>
+<p>Check Explorer gets one quoted argument and GitHub links have no query string.</p>
+<p>files: projmap-win/src/main.rs</p>
+<p>done when: tests cover a folder with spaces and a normalised https GitHub link.</p>
+<ul>
+<li>[ ] A5 Freebuff state path candidates</li>
+</ul>
+<p>Cover the read-only state path order: override env var, <code>.config\freebuff-desktop</code>, APPDATA, Electron userData.</p>
+<p>files: projmap-win/src/main.rs</p>
+<p>done when: tests cover each candidate, the <code>.bak</code> fallback, and an empty AppData folder that must not win.</p>
+<ul>
+<li>[ ] A6 Freebuff state local-projects scan</li>
+</ul>
+<p>Check the tab reads local-projects next to the chosen state file and skips broken JSON without a crash.</p>
+<p>files: projmap-win/src/main.rs, projmap-win/src/projects.rs</p>
+<p>done when: tests load a temp state file with local projects and one with corrupt JSON.</p>
+<ul>
+<li>[ ] A7 Stats and project checks</li>
+</ul>
+<p>Cover the README.md, AGENTS.md and TODO.md checks and git status read used by the project list.</p>
+<p>files: projmap-win/src/projects.rs, projmap-win/src/stats.rs</p>
+<p>done when: tests cover a folder with all markers, a folder with none, and a non-git folder.</p>
+<ul>
+<li>[ ] A8 README truth pass</li>
+</ul>
+<p>Make the README build, test and lookup notes match the code and tests.</p>
+<p>files: projmap-win/README.md</p>
+<p>done when: the README commands run clean and every lookup step in the text has a matching test.</p></div>
+</div></section>
+<footer><div class="wrap">Built by rules_site.py from each project's rules/ folder. Do not edit rules-site/ by hand.</div></footer>
+</body>
+</html>

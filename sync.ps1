@@ -3,7 +3,7 @@
 # Only git, files and the mailbox are touched.
 #
 # Usage:
-#   powershell -NoProfile -ExecutionPolicy Bypass -File C:\projects\buffy\sync.ps1
+#   powershell -NoProfile -ExecutionPolicy Bypass -File C:\Project\buffy\sync.ps1
 # Options (environment or parameter):
 #   FLEET_MACHINE   fleet name, default: host name up to the first '-' (ASUS-TUF-Z790 -> asus)
 #   FLEET_MAILBOX   mailbox clone, default: %USERPROFILE%\agent2agent

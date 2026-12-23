@@ -1,0 +1,28 @@
+{
+  "projects": [
+    {
+      "name": "buffdeck",
+      "path": "C:\\Users\\B1NDL\\OneDrive\\Documents\\ChatGPT\\buffdeck"
+    },
+    {
+      "name": "projmap",
+      "path": "C:\\Users\\B1NDL\\OneDrive\\Documents\\ChatGPT\\buffdeck\\projmap-win"
+    },
+    {
+      "name": "Codefield",
+      "path": "C:\\Users\\B1NDL\\OneDrive\\Documents\\ChatGPT\\Codepg\\Codefield-Current"
+    },
+    {
+      "name": "orbit",
+      "path": "C:\\Users\\B1NDL\\OneDrive\\Documents\\ChatGPT\\orbit"
+    },
+    {
+      "name": "iron",
+      "path": "C:\\Project\\freebuff\\iron-repo"
+    },
+    {
+      "name": "merge-tracker",
+      "path": "C:\\Users\\B1NDL\\Work\\merge-tracker"
+    }
+  ]
+}

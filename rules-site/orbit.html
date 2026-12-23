@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>orbit — rules</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<span class="brand">buffy fleet &middot; rules</span>
+<nav><a href="index.html">Fleet</a><a href="rules.html">Rules</a></nav>
+</div></header>
+<div class="hero"><div class="wrap">
+<div class="crumb"><a href="index.html">&larr; all projects</a> &middot; orbit</div>
+<div class="kicker">Roadmap &middot; orbit</div>
+<h1>orbit</h1>
+<p class="lede">turn the Orbit loot tracker prototype (orbit-bdo-loot-tracker) into a working local app with its shown features.</p>
+<div class="stats">
+<div class="stat"><b>0 / 8</b><span>cards landed</span></div>
+<div class="stat"><b>0 / 10 h</b><span>hours done</span></div>
+<div class="stat"><b>8</b><span>cards open</span></div>
+<div class="stat"><b>A1</b><span>current card</span></div>
+</div>
+</div></div>
+<section id="now"><div class="wrap">
+<div class="secno"><b>01</b> &mdash; Now</div>
+<h2>orbit &middot; A1</h2>
+<p class="sub">Top unchecked step: Read rules/RULES.md and orbit-bdo-loot-tracker/dist/index.html.</p>
+<div class="card current">
+<span class="pill current">current card</span>
+<div class="id">A1</div>
+<h3>Split the prototype into app files Move the inline CSS and script out of dist/index.html into local style and script files; keep the same look.</h3>
+<p class="goal">Read <code>rules/RULES.md</code> and <code>rules/TASKS.md</code> first.</p>
+<ul class="steps"><li class="next">Read rules/RULES.md and orbit-bdo-loot-tracker/dist/index.html.</li><li>Copy the inline CSS into orbit-bdo-loot-tracker/src/style.css and link it from index.html.</li><li>Copy the inline script into orbit-bdo-loot-tracker/src/orbit.js and load it with type=&quot;module&quot;.</li><li>Keep the version tag, footer text and all visible sections unchanged.</li><li>Open dist/index.html directly from disk and check the console has no errors.</li><li>Check the page shows the same timer, four cards, chart and drop list as before.</li><li>Tick this card A1 in rules/ROADMAP.md.</li><li>Move card A2 steps into rules/TASKS.md.</li></ul>
+<div class="meta"><b>files:</b> orbit-bdo-loot-tracker/dist/index.html, orbit-bdo-loot-tracker/src/style.css, orbit-bdo-loot-tracker/src/orbit.js<br><b>done when:</b> the page loads offline from local files and shows the same four stat cards, chart and drop list.</div>
+<div class="progress"><i style="width:0%"></i></div>
+<div class="meta" style="margin-top:10px">steps 0 / 8 done</div>
+</div>
+</div></section>
+<section id="open"><div class="wrap">
+<div class="secno"><b>02</b> &mdash; Open cards</div>
+<h2>8 cards still open.</h2>
+<p class="sub">One card at a time. The highlighted card is the one in rules/TASKS.md now.</p>
+<div class="grid"><article class="card current" id="card-A1">
+<span class="pill current">current card</span>
+<div class="id">A1</div>
+<h3>Split the prototype into app files Move the inline CSS and script out of dist/index.html into local style and script files; keep the same look.</h3>
+
+<div class="meta"><b>files:</b> orbit-bdo-loot-tracker/dist/index.html, orbit-bdo-loot-tracker/src/style.css, orbit-bdo-loot-tracker/src/orbit.js<br><b>done when:</b> the page loads offline from local files and shows the same four stat cards, chart and drop list.</div>
+</article><article class="card open" id="card-A2">
+<span class="pill open">open</span>
+<div class="id">A2</div>
+<h3>Session timer with pause and resume Make the start/pause button work and keep elapsed time across a page reload.</h3>
+
+<div class="meta"><b>files:</b> orbit-bdo-loot-tracker/src/orbit.js, orbit-bdo-loot-tracker/dist/index.html<br><b>done when:</b> Pause stops the clock, Resume continues from the same time, and a reload restores elapsed time and paused state.</div>
+</article><article class="card open" id="card-A3">
+<span class="pill open">open</span>
+<div class="id">A3</div>
+<h3>Manual drop form Wire the Manual drop button to a small form for item name, quantity and silver value.</h3>
+
+<div class="meta"><b>files:</b> orbit-bdo-loot-tracker/src/orbit.js, orbit-bdo-loot-tracker/dist/index.html<br><b>done when:</b> a new drop appears at the top of Recent drops with its time, quantity and value.</div>
+</article><article class="card open" id="card-A4">
+<span class="pill open">open</span>
+<div class="id">A4</div>
+<h3>Local storage model Save sessions and drops in localStorage under one versioned key.</h3>
+
+<div class="meta"><b>files:</b> orbit-bdo-loot-tracker/src/orbit.js<br><b>done when:</b> drops and sessions survive a reload, corrupt stored JSON is ignored without a crash, and a reset clears them.</div>
+</article><article class="card open" id="card-A5">
+<span class="pill open">open</span>
+<div class="id">A5</div>
+<h3>Live totals Compute total loot, silver per hour, trash per hour and rare drops from the stored session and drops.</h3>
+
+<div class="meta"><b>files:</b> orbit-bdo-loot-tracker/src/orbit.js<br><b>done when:</b> tests on sample drops match the four card values and the values update when a drop is added.</div>
+</article><article class="card open" id="card-A6">
+<span class="pill open">open</span>
+<div class="id">A6</div>
+<h3>7-session chart Build the Silver per hour bars and the average line from stored sessions.</h3>
+
+<div class="meta"><b>files:</b> orbit-bdo-loot-tracker/src/orbit.js<br><b>done when:</b> bar heights and the average match sample sessions in tests and the chart redraws after a session ends.</div>
+</article><article class="card open" id="card-A7">
+<span class="pill open">open</span>
+<div class="id">A7</div>
+<h3>Local backup and restore Add export and import of the local data as one JSON file, with no network.</h3>
+
+<div class="meta"><b>files:</b> orbit-bdo-loot-tracker/src/orbit.js, orbit-bdo-loot-tracker/dist/index.html<br><b>done when:</b> export then import restores the same sessions and drops, and bad import files show an error without changing data.</div>
+</article><article class="card open" id="card-A8">
+<span class="pill open">open</span>
+<div class="id">A8</div>
+<h3>README and test command Write the run steps, data rules and test command for the small app.</h3>
+
+<div class="meta"><b>files:</b> orbit-bdo-loot-tracker/README.md, orbit-bdo-loot-tracker/tests/<br><b>done when:</b> `node --test orbit-bdo-loot-tracker/tests/*.test.js` passes and the README run steps open the tracker with no telemetry.</div>
+</article></div>
+</div></section>
+<section id="tasks"><div class="wrap">
+<div class="secno"><b>04</b> &mdash; rules/TASKS.md</div>
+<h2>The short list.</h2>
+<div class="doc"><p>Now: A1 Split the prototype into app files</p>
+<ul>
+<li>[ ] Read rules/RULES.md and orbit-bdo-loot-tracker/dist/index.html.</li>
+<li>[ ] Copy the inline CSS into orbit-bdo-loot-tracker/src/style.css and link it from index.html.</li>
+<li>[ ] Copy the inline script into orbit-bdo-loot-tracker/src/orbit.js and load it with type=&quot;module&quot;.</li>
+<li>[ ] Keep the version tag, footer text and all visible sections unchanged.</li>
+<li>[ ] Open dist/index.html directly from disk and check the console has no errors.</li>
+<li>[ ] Check the page shows the same timer, four cards, chart and drop list as before.</li>
+<li>[ ] Tick this card A1 in rules/ROADMAP.md.</li>
+<li>[ ] Move card A2 steps into rules/TASKS.md.</li>
+</ul></div>
+</div></section>
+<section id="rules"><div class="wrap">
+<div class="secno"><b>05</b> &mdash; rules/RULES.md</div>
+<h2>How agents work here.</h2>
+<div class="doc"><h1>Rules for orbit</h1>
+<p>The spec is the Orbit prototype in orbit-bdo-loot-tracker/dist/index.html and its README once written. Orbit is deliberately small: local data, instant load, no telemetry.</p>
+<ul>
+<li>Freecode first for work. Freebuff for planning, review and merges.</li>
+<li>Read rules/RULES.md and rules/TASKS.md first. Open ROADMAP.md only when a card ends.</li>
+<li>Do the top unchecked step in rules/TASKS.md, then tick it.</li>
+<li>Tests before commit. Keep the app static and offline: no server, no network calls, no analytics.</li>
+<li>Do not add accounts, cloud sync or new pages. Use only the features the prototype shows.</li>
+<li>Small commits. No build step unless the card states why.</li>
+<li>Do not invent scope. Ask when unsure.</li>
+<li>When a card&#x27;s acceptance tests pass, tick the card in ROADMAP.md and move the next card&#x27;s steps into TASKS.md.</li>
+</ul></div>
+</div></section>
+<section id="roadmap"><div class="wrap">
+<div class="secno"><b>06</b> &mdash; rules/ROADMAP.md</div>
+<h2>The full roadmap.</h2>
+<div class="doc"><h1>Roadmap: orbit</h1>
+<p>Goal: turn the Orbit loot tracker prototype (orbit-bdo-loot-tracker) into a working local app with its shown features.</p>
+<p>Hours: 0 of 10 done</p>
+<h2>Cards</h2>
+<ul>
+<li>[ ] A1 Split the prototype into app files</li>
+</ul>
+<p>Move the inline CSS and script out of dist/index.html into local style and script files; keep the same look.</p>
+<p>files: orbit-bdo-loot-tracker/dist/index.html, orbit-bdo-loot-tracker/src/style.css, orbit-bdo-loot-tracker/src/orbit.js</p>
+<p>done when: the page loads offline from local files and shows the same four stat cards, chart and drop list.</p>
+<ul>
+<li>[ ] A2 Session timer with pause and resume</li>
+</ul>
+<p>Make the start/pause button work and keep elapsed time across a page reload.</p>
+<p>files: orbit-bdo-loot-tracker/src/orbit.js, orbit-bdo-loot-tracker/dist/index.html</p>
+<p>done when: Pause stops the clock, Resume continues from the same time, and a reload restores elapsed time and paused state.</p>
+<ul>
+<li>[ ] A3 Manual drop form</li>
+</ul>
+<p>Wire the Manual drop button to a small form for item name, quantity and silver value.</p>
+<p>files: orbit-bdo-loot-tracker/src/orbit.js, orbit-bdo-loot-tracker/dist/index.html</p>
+<p>done when: a new drop appears at the top of Recent drops with its time, quantity and value.</p>
+<ul>
+<li>[ ] A4 Local storage model</li>
+</ul>
+<p>Save sessions and drops in localStorage under one versioned key.</p>
+<p>files: orbit-bdo-loot-tracker/src/orbit.js</p>
+<p>done when: drops and sessions survive a reload, corrupt stored JSON is ignored without a crash, and a reset clears them.</p>
+<ul>
+<li>[ ] A5 Live totals</li>
+</ul>
+<p>Compute total loot, silver per hour, trash per hour and rare drops from the stored session and drops.</p>
+<p>files: orbit-bdo-loot-tracker/src/orbit.js</p>
+<p>done when: tests on sample drops match the four card values and the values update when a drop is added.</p>
+<ul>
+<li>[ ] A6 7-session chart</li>
+</ul>
+<p>Build the Silver per hour bars and the average line from stored sessions.</p>
+<p>files: orbit-bdo-loot-tracker/src/orbit.js</p>
+<p>done when: bar heights and the average match sample sessions in tests and the chart redraws after a session ends.</p>
+<ul>
+<li>[ ] A7 Local backup and restore</li>
+</ul>
+<p>Add export and import of the local data as one JSON file, with no network.</p>
+<p>files: orbit-bdo-loot-tracker/src/orbit.js, orbit-bdo-loot-tracker/dist/index.html</p>
+<p>done when: export then import restores the same sessions and drops, and bad import files show an error without changing data.</p>
+<ul>
+<li>[ ] A8 README and test command</li>
+</ul>
+<p>Write the run steps, data rules and test command for the small app.</p>
+<p>files: orbit-bdo-loot-tracker/README.md, orbit-bdo-loot-tracker/tests/</p>
+<p>done when: <code>node --test orbit-bdo-loot-tracker/tests/*.test.js</code> passes and the README run steps open the tracker with no telemetry.</p></div>
+</div></section>
+<footer><div class="wrap">Built by rules_site.py from each project's rules/ folder. Do not edit rules-site/ by hand.</div></footer>
+</body>
+</html>

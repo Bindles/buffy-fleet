@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rules — Buffy fleet</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<span class="brand">buffy fleet &middot; rules</span>
+<nav><a href="index.html">Fleet</a><a href="rules.html" style="color:var(--accent)">Rules</a></nav>
+</div></header>
+<div class="hero"><div class="wrap">
+<div class="kicker">Rules framework</div>
+<h1>The rules text.</h1>
+<p class="lede">PROJECT-RULES.md is the shape every project's rules/ folder follows. Below it: the shared rules,
+then each project's own rules/RULES.md and the standard night job prompt.</p>
+</div></div>
+<section id="framework"><div class="wrap">
+<div class="secno"><b>01</b> &mdash; PROJECT-RULES.md</div>
+<h2>The shape of rules/.</h2>
+<div class="doc"><h1>PROJECT-RULES: the rules/ folder every project keeps</h1>
+<p>One small folder per project, same shape everywhere: <code>rules/</code>. Shape follows iron&#x27;s roadmap: cards with ids and acceptance tests.</p>
+<h2>Files</h2>
+<h3>rules/ROADMAP.md (the map, changes rarely)</h3>
+<p>A list of cards. Each card:</p>
+<ul>
+<li><code>- [ ] A7</code> id (letter group + number) and checkbox, ticked when landed.</li>
+<li>one line: what it builds.</li>
+<li><code>files:</code> the files or folders it touches.</li>
+<li><code>done when:</code> one or two observable acceptance tests.</li>
+</ul>
+<p>A card is about 1 to 2 hours of work. A night of work should hold about 10 hours of cards (merge-tracker: a shorter list).</p>
+<p>At the top: <code>Goal:</code> one line, and <code>Hours: X of Y done</code>.</p>
+<h3>rules/TASKS.md (the short list, changes every step)</h3>
+<p>The tiny steps for the CURRENT card only. 10 to 20 lines, not more.</p>
+<ul>
+<li><code>- [ ] step</code> next todo, ticked as it goes.</li>
+</ul>
+<p>One line at the top: <code>Now: A7 &lt;card name&gt;</code>.</p>
+<h3>rules/RULES.md (how agents work here)</h3>
+<p>Short: freecode first on work, tests before commit, small commits, tick tasks, land a card then edit the roadmap, do not invent scope, ask when unsure. Point to the project&#x27;s README or docs as the spec.</p>
+<h2>Order of use</h2>
+<ol>
+<li>Read RULES.md and TASKS.md first. Open ROADMAP.md only when the card ends.</li>
+<li>Do the top unchecked step. Tick it.</li>
+<li>When the card&#x27;s acceptance tests pass, tick the card in ROADMAP.md, move the next card&#x27;s steps into TASKS.md.</li>
+</ol>
+<h2>Night mode</h2>
+<ul>
+<li>Night work only touches code in these projects. No open source at night.</li>
+<li>1 or 2 projects at a time per box. One card at a time.</li>
+</ul></div>
+</div></section>
+<section id="prompt"><div class="wrap">
+<div class="secno"><b>02</b> &mdash; Night job prompt</div>
+<h2>What rules_queue.py puts on each job.</h2>
+<div class="doc"><pre><code>Read rules/RULES.md and rules/TASKS.md in this folder. Do the top unchecked step in rules/TASKS.md and tick it. When a card lands, tick it in rules/ROADMAP.md and move the next card&#x27;s steps into rules/TASKS.md.</code></pre></div>
+</div></section>
+<section id="project-rules"><div class="wrap">
+<div class="secno"><b>03</b> &mdash; Project rules</div>
+<h2>How each project works.</h2>
+<div class="doc"><h2>buffdeck &mdash; rules/RULES.md</h2><h1>Rules for buffdeck</h1>
+<p>The spec is the project docs: README.md, AGENTS.md, CORE-SPEC.md, docs/AGENTVIEW.md, docs/ONE-KANBAN.md and docs/WORKBENCH-ROADMAP.md.</p>
+<ul>
+<li>Freecode first for work. Freebuff for planning, review and merges.</li>
+<li>Read rules/RULES.md and rules/TASKS.md first. Open ROADMAP.md only when a card ends.</li>
+<li>Do the top unchecked step in rules/TASKS.md, then tick it.</li>
+<li>Write the test before the code. Tests before every commit.</li>
+<li>Run the narrow check for the card (<code>cargo test --bin buffdeck &lt;filter&gt;</code>, fmt, clippy). State what was and was not run.</li>
+<li>Small commits, clear messages. Keep existing screens and behavior unless a card says otherwise.</li>
+<li>Never touch real <code>~/.config/freebuff-desktop</code>, <code>~/.config/manicode</code>, <code>~/.config/buffdeck</code>, <code>~/.local</code> or <code>~/.codex</code>. Use temp homes and fake binaries.</li>
+<li>No secrets in logs, docs, tests or commits.</li>
+<li>Do not invent scope. Ask when unsure.</li>
+<li>When a card&#x27;s acceptance tests pass, tick the card in ROADMAP.md and move the next card&#x27;s steps into TASKS.md.</li>
+</ul><h2>projmap &mdash; rules/RULES.md</h2><h1>Rules for projmap</h1>
+<p>The spec is projmap-win/README.md. ProjMap is a separate app; it lives inside the buffdeck repo folder.</p>
+<ul>
+<li>Freecode first for work. Freebuff for planning, review and merges.</li>
+<li>Read rules/RULES.md and rules/TASKS.md first. Open ROADMAP.md only when a card ends.</li>
+<li>Do the top unchecked step in rules/TASKS.md, then tick it.</li>
+<li>Tests before commit. Run <code>cargo test --manifest-path projmap-win/Cargo.toml</code> and fmt.</li>
+<li>Do not start a visible ProjMap window in tests. Use temp folders and fake process output.</li>
+<li>Small commits. Do not touch BuffDeck source unless a card says so.</li>
+<li>No new dependency unless the card states why.</li>
+<li>Do not invent scope. Ask when unsure.</li>
+<li>When a card&#x27;s acceptance tests pass, tick the card in ROADMAP.md and move the next card&#x27;s steps into TASKS.md.</li>
+</ul><h2>Codefield &mdash; rules/RULES.md</h2><h1>Rules for Codefield</h1>
+<p>The spec is README.md, docs/product-spec.md, docs/codefield-2.0-spec.md, docs/unified-app.md, docs/unified-app-tasklist.md and docs/AGENT-WORKFLOW.md.</p>
+<ul>
+<li>Freecode first for work. Freebuff for planning, review and merges.</li>
+<li>Read rules/RULES.md and rules/TASKS.md first. Open ROADMAP.md only when a card ends.</li>
+<li>Do the top unchecked step in rules/TASKS.md, then tick it.</li>
+<li>Tests before commit. Checks: <code>node --test tests/*.test.js</code>, <code>npm test</code>, <code>npm run build</code>.</li>
+<li>One owner per card. If you use the workspace board, claim the card and paths before edits.</li>
+<li>Small commits. Do not redo completed core work or add layout and CSS work.</li>
+<li>Do not claim a language Trace status of ready or a browser check you did not run.</li>
+<li>Do not invent scope. Ask when unsure.</li>
+<li>When a card&#x27;s acceptance tests pass, tick the card in ROADMAP.md and move the next card&#x27;s steps into TASKS.md.</li>
+</ul><h2>orbit &mdash; rules/RULES.md</h2><h1>Rules for orbit</h1>
+<p>The spec is the Orbit prototype in orbit-bdo-loot-tracker/dist/index.html and its README once written. Orbit is deliberately small: local data, instant load, no telemetry.</p>
+<ul>
+<li>Freecode first for work. Freebuff for planning, review and merges.</li>
+<li>Read rules/RULES.md and rules/TASKS.md first. Open ROADMAP.md only when a card ends.</li>
+<li>Do the top unchecked step in rules/TASKS.md, then tick it.</li>
+<li>Tests before commit. Keep the app static and offline: no server, no network calls, no analytics.</li>
+<li>Do not add accounts, cloud sync or new pages. Use only the features the prototype shows.</li>
+<li>Small commits. No build step unless the card states why.</li>
+<li>Do not invent scope. Ask when unsure.</li>
+<li>When a card&#x27;s acceptance tests pass, tick the card in ROADMAP.md and move the next card&#x27;s steps into TASKS.md.</li>
+</ul><h2>iron &mdash; rules/RULES.md</h2><h1>Rules for iron</h1>
+<p>The spec is README.md, DOCTRINE.md, CONFORMANCE.md, PORTING.md and KANBAN.md.</p>
+<ul>
+<li>Freecode first for work. Freebuff for planning, review and merges.</li>
+<li>Read rules/RULES.md and rules/TASKS.md first. Open ROADMAP.md only when a card ends.</li>
+<li>Do the top unchecked step in rules/TASKS.md, then tick it.</li>
+<li>Tests before commit. Run the smallest crate check that proves the card, then fmt and clippy on changed crates.</li>
+<li>One owner per file. No new dependency without a stated reason in the card.</li>
+<li>State the command and exit code. A claim is not a result.</li>
+<li>Small commits. Do not invent scope. Ask when unsure.</li>
+<li>When a card&#x27;s acceptance tests pass, tick the card in ROADMAP.md and move the next card&#x27;s steps into TASKS.md.</li>
+</ul><h2>merge-tracker &mdash; rules/RULES.md</h2><h1>Rules for merge-tracker</h1>
+<p>The spec is README.md, HOW_IT_WORKS.md and PERFORMANCE.md.</p>
+<ul>
+<li>Freecode first for work. Freebuff for planning, review and merges.</li>
+<li>Read rules/RULES.md and rules/TASKS.md first. Open ROADMAP.md only when a card ends.</li>
+<li>Do the top unchecked step in rules/TASKS.md, then tick it.</li>
+<li>Tests before commit. Checks: <code>cd contributions &amp;&amp; python3 test_tracker.py</code> and <code>cd gpui-merge-tracker &amp;&amp; cargo test</code>.</li>
+<li>Tests use a fake API and temp files. No network and no real GitHub token in tests.</li>
+<li>Small commits. No server and no database; the data stays in the repo.</li>
+<li>Do not invent scope. Ask when unsure.</li>
+<li>When a card&#x27;s acceptance tests pass, tick the card in ROADMAP.md and move the next card&#x27;s steps into TASKS.md.</li>
+</ul></div>
+</div></section>
+<footer><div class="wrap">Built by rules_site.py from each project's rules/ folder. Do not edit rules-site/ by hand.</div></footer>
+</body>
+</html>

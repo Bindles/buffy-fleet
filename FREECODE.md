@@ -22,10 +22,10 @@ Reproduce the issue with a failing test, then fix it. Run the project's test com
 `python queue_run.py start <id>` prints the launch line for a queued job:
 
 ```text
-cd C:\projects\<project>
+cd C:\Project\<project>
 freecode "<prompt>"
 ```
 
-- `cd` opens the project folder under `C:\projects` (or the full path when `project` is a path).
+- `cd` opens the project folder under `C:\Project` (or the full path when `project` is a path).
 - `freecode "<prompt>"` starts freecode with the job's `prompt` text.
 - The runner only starts a job when a slot is free: at most 1 `open_source` job running across the fleet, at most 3 freecode runs at a time, and with night mode on (`NIGHT.md` or `STATE.json`) only `night_project` jobs.

@@ -6,10 +6,10 @@ Every Buffy PC (asus, linux, legion, 11400) uses the same folder layout and pull
 
 | PC | Fleet folder | Notes |
 | --- | --- | --- |
-| asus | `C:\projects\buffy` | Lead PC (buffy-0 and buffy-1, 12 h shifts). |
+| asus | `C:\Project\buffy` | Lead PC (buffy-0 and buffy-1, 12 h shifts). |
 | linux | `~/projects/buffy` | On Linux. |
 | legion | `~/projects/buffy` | On Linux. |
-| 11400 | `C:\projects\buffy` | On Windows. |
+| 11400 | `C:\Project\buffy` | On Windows. |
 
 ## Layout inside the fleet folder
 
@@ -36,13 +36,13 @@ git clone https://github.com/bindles/buffy-fleet
 ```
 
 2. Put it at the fleet path for your machine:
-   - Windows: `C:\projects\buffy`
+   - Windows: `C:\Project\buffy`
    - Linux: `~/projects/buffy`
 
 ```bash
 # Windows (Git Bash)
-mkdir -p /c/projects
-git clone https://github.com/bindles/buffy-fleet /c/projects/buffy
+mkdir -p /c/Project
+git clone https://github.com/bindles/buffy-fleet /c/Project/buffy
 
 # Linux
 mkdir -p ~/projects
@@ -56,7 +56,7 @@ git clone https://github.com/bindles/buffy-fleet ~/projects/buffy
 1. Pull before work:
 
 ```bash
-cd C:\projects\buffy      # or ~/projects/buffy
+cd C:\Project\buffy      # or ~/projects/buffy
 git pull --rebase
 ```
 

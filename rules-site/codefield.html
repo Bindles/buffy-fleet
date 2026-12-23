@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codefield — rules</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<span class="brand">buffy fleet &middot; rules</span>
+<nav><a href="index.html">Fleet</a><a href="rules.html">Rules</a></nav>
+</div></header>
+<div class="hero"><div class="wrap">
+<div class="crumb"><a href="index.html">&larr; all projects</a> &middot; Codefield</div>
+<div class="kicker">Roadmap &middot; Codefield</div>
+<h1>Codefield</h1>
+<p class="lede">close the open page-adoption gaps in docs/unified-app-tasklist.md and docs/codefield-2.0-implementation.md.</p>
+<div class="stats">
+<div class="stat"><b>0 / 8</b><span>cards landed</span></div>
+<div class="stat"><b>0 / 10 h</b><span>hours done</span></div>
+<div class="stat"><b>8</b><span>cards open</span></div>
+<div class="stat"><b>A1</b><span>current card</span></div>
+</div>
+</div></div>
+<section id="now"><div class="wrap">
+<div class="secno"><b>01</b> &mdash; Now</div>
+<h2>Codefield &middot; A1</h2>
+<p class="sub">Top unchecked step: Read rules/RULES.md, docs/unified-app-tasklist.md row U03, docs/learner-state.md and docs/AGENT-WORKFLOW.md.</p>
+<div class="card current">
+<span class="pill current">current card</span>
+<div class="id">A1</div>
+<h3>U03: learner state on the remaining pages Move the remaining pages off old storage keys onto the shared learner-state ledger.</h3>
+<p class="goal">Read <code>rules/RULES.md</code> and <code>rules/TASKS.md</code> first.</p>
+<ul class="steps"><li class="next">Read rules/RULES.md, docs/unified-app-tasklist.md row U03, docs/learner-state.md and docs/AGENT-WORKFLOW.md.</li><li>List which pages still use old storage keys (grep the page scripts for old key names).</li><li>Pick the smallest remaining page and wire its read to app/learner-state.js.</li><li>Wire its write and add the one-time migration from the old key.</li><li>Add a test in tests/learner-state.test.js for the migration and the page read.</li><li>Run `node --test tests/learner-state.test.js`.</li><li>Run `node tools/surface-map-check.mjs` if the page route changed.</li><li>Update docs/learner-state.md and the U03 row in docs/unified-app-tasklist.md.</li><li>Tick this card A1 in rules/ROADMAP.md and move card A2 steps into rules/TASKS.md.</li></ul>
+<div class="meta"><b>files:</b> app/learner-state.js, app/app.js, tests/learner-state.test.js<br><b>done when:</b> tests prove old keys migrate once and the remaining pages read and write the shared ledger; `node --test tests/learner-state.test.js` passes.</div>
+<div class="progress"><i style="width:0%"></i></div>
+<div class="meta" style="margin-top:10px">steps 0 / 9 done</div>
+</div>
+</div></section>
+<section id="open"><div class="wrap">
+<div class="secno"><b>02</b> &mdash; Open cards</div>
+<h2>8 cards still open.</h2>
+<p class="sub">One card at a time. The highlighted card is the one in rules/TASKS.md now.</p>
+<div class="grid"><article class="card current" id="card-A1">
+<span class="pill current">current card</span>
+<div class="id">A1</div>
+<h3>U03: learner state on the remaining pages Move the remaining pages off old storage keys onto the shared learner-state ledger.</h3>
+
+<div class="meta"><b>files:</b> app/learner-state.js, app/app.js, tests/learner-state.test.js<br><b>done when:</b> tests prove old keys migrate once and the remaining pages read and write the shared ledger; `node --test tests/learner-state.test.js` passes.</div>
+</article><article class="card open" id="card-A2">
+<span class="pill open">open</span>
+<div class="id">A2</div>
+<h3>U05: run result contract on the remaining pages Feed run status and output through the shared run-result contract instead of legacy results.</h3>
+
+<div class="meta"><b>files:</b> app/run-result.js, app/run-text.js, tests/run-output.test.js<br><b>done when:</b> tests cover success, error and timeout results from a page call; `node --test tests/run-output.test.js` passes.</div>
+</article><article class="card open" id="card-A3">
+<span class="pill open">open</span>
+<div class="id">A3</div>
+<h3>C02: Practice loop UI (LC06) and LC10 Wire the Practice loop model into the problem UI and record the LC10 evidence.</h3>
+
+<div class="meta"><b>files:</b> app/practice-loop.js, tests/practice-loop.test.js, tools/practice-loop-check.mjs<br><b>done when:</b> `node --test tests/practice-loop.test.js` passes and the practice check reports the wired flow.</div>
+</article><article class="card open" id="card-A4">
+<span class="pill open">open</span>
+<div class="id">A4</div>
+<h3>R02: Playground status note and browser check Use the shared status messages in Playground and extend the browser journey check.</h3>
+
+<div class="meta"><b>files:</b> app/status-message.js, app/status-view.js, tools/status-rule-check.mjs, tools/journey-browser.mjs<br><b>done when:</b> `node --test tests/state-rule.test.js` passes and the journey browser check covers the Playground note.</div>
+</article><article class="card open" id="card-A5">
+<span class="pill open">open</span>
+<div class="id">A5</div>
+<h3>T01: trace panel parity evidence Compare the trace panel model with the recorded goldens and record what is still open.</h3>
+
+<div class="meta"><b>files:</b> src/trace-view.js, tests/trace-goldens.test.js, docs/acceptance-matrix.md<br><b>done when:</b> `node --test tests/trace-goldens.test.js` passes and acceptance-matrix.md names the panel result.</div>
+</article><article class="card open" id="card-A6">
+<span class="pill open">open</span>
+<div class="id">A6</div>
+<h3>C01: Learn old tracks on learner state Make the old track pages use the Learn hub keys and progress ledger.</h3>
+
+<div class="meta"><b>files:</b> app/learn-hub.js, tests/learn-hub.test.js, docs/learn-hub.md<br><b>done when:</b> tests prove track checkpoints move into the shared ledger; `node --test tests/learn-hub.test.js` passes.</div>
+</article><article class="card open" id="card-A7">
+<span class="pill open">open</span>
+<div class="id">A7</div>
+<h3>R04: non-JS execution and fallback evidence Check the missing-toolchain fallback end to end against the remote services, with a compile error and a timeout.</h3>
+
+<div class="meta"><b>files:</b> tests/execution-local.test.js, docs/language-parity.md, tools/language-content-check.mjs<br><b>done when:</b> a dated evidence line with exact commands is in language-parity.md and `node --test tests/language-content.test.js` passes.</div>
+</article><article class="card open" id="card-A8">
+<span class="pill open">open</span>
+<div class="id">A8</div>
+<h3>Build and claims gate Run the full checks after the adoption cards and update the acceptance matrix.</h3>
+
+<div class="meta"><b>files:</b> docs/acceptance-matrix.md, tests/<br><b>done when:</b> `npm test` and `npm run build` pass and acceptance-matrix.md matches the tree.</div>
+</article></div>
+</div></section>
+<section id="tasks"><div class="wrap">
+<div class="secno"><b>04</b> &mdash; rules/TASKS.md</div>
+<h2>The short list.</h2>
+<div class="doc"><p>Now: A1 U03: learner state on the remaining pages</p>
+<ul>
+<li>[ ] Read rules/RULES.md, docs/unified-app-tasklist.md row U03, docs/learner-state.md and docs/AGENT-WORKFLOW.md.</li>
+<li>[ ] List which pages still use old storage keys (grep the page scripts for old key names).</li>
+<li>[ ] Pick the smallest remaining page and wire its read to app/learner-state.js.</li>
+<li>[ ] Wire its write and add the one-time migration from the old key.</li>
+<li>[ ] Add a test in tests/learner-state.test.js for the migration and the page read.</li>
+<li>[ ] Run <code>node --test tests/learner-state.test.js</code>.</li>
+<li>[ ] Run <code>node tools/surface-map-check.mjs</code> if the page route changed.</li>
+<li>[ ] Update docs/learner-state.md and the U03 row in docs/unified-app-tasklist.md.</li>
+<li>[ ] Tick this card A1 in rules/ROADMAP.md and move card A2 steps into rules/TASKS.md.</li>
+</ul></div>
+</div></section>
+<section id="rules"><div class="wrap">
+<div class="secno"><b>05</b> &mdash; rules/RULES.md</div>
+<h2>How agents work here.</h2>
+<div class="doc"><h1>Rules for Codefield</h1>
+<p>The spec is README.md, docs/product-spec.md, docs/codefield-2.0-spec.md, docs/unified-app.md, docs/unified-app-tasklist.md and docs/AGENT-WORKFLOW.md.</p>
+<ul>
+<li>Freecode first for work. Freebuff for planning, review and merges.</li>
+<li>Read rules/RULES.md and rules/TASKS.md first. Open ROADMAP.md only when a card ends.</li>
+<li>Do the top unchecked step in rules/TASKS.md, then tick it.</li>
+<li>Tests before commit. Checks: <code>node --test tests/*.test.js</code>, <code>npm test</code>, <code>npm run build</code>.</li>
+<li>One owner per card. If you use the workspace board, claim the card and paths before edits.</li>
+<li>Small commits. Do not redo completed core work or add layout and CSS work.</li>
+<li>Do not claim a language Trace status of ready or a browser check you did not run.</li>
+<li>Do not invent scope. Ask when unsure.</li>
+<li>When a card&#x27;s acceptance tests pass, tick the card in ROADMAP.md and move the next card&#x27;s steps into TASKS.md.</li>
+</ul></div>
+</div></section>
+<section id="roadmap"><div class="wrap">
+<div class="secno"><b>06</b> &mdash; rules/ROADMAP.md</div>
+<h2>The full roadmap.</h2>
+<div class="doc"><h1>Roadmap: Codefield</h1>
+<p>Goal: close the open page-adoption gaps in docs/unified-app-tasklist.md and docs/codefield-2.0-implementation.md.</p>
+<p>Hours: 0 of 10 done</p>
+<h2>Cards</h2>
+<ul>
+<li>[ ] A1 U03: learner state on the remaining pages</li>
+</ul>
+<p>Move the remaining pages off old storage keys onto the shared learner-state ledger.</p>
+<p>files: app/learner-state.js, app/app.js, tests/learner-state.test.js</p>
+<p>done when: tests prove old keys migrate once and the remaining pages read and write the shared ledger; <code>node --test tests/learner-state.test.js</code> passes.</p>
+<ul>
+<li>[ ] A2 U05: run result contract on the remaining pages</li>
+</ul>
+<p>Feed run status and output through the shared run-result contract instead of legacy results.</p>
+<p>files: app/run-result.js, app/run-text.js, tests/run-output.test.js</p>
+<p>done when: tests cover success, error and timeout results from a page call; <code>node --test tests/run-output.test.js</code> passes.</p>
+<ul>
+<li>[ ] A3 C02: Practice loop UI (LC06) and LC10</li>
+</ul>
+<p>Wire the Practice loop model into the problem UI and record the LC10 evidence.</p>
+<p>files: app/practice-loop.js, tests/practice-loop.test.js, tools/practice-loop-check.mjs</p>
+<p>done when: <code>node --test tests/practice-loop.test.js</code> passes and the practice check reports the wired flow.</p>
+<ul>
+<li>[ ] A4 R02: Playground status note and browser check</li>
+</ul>
+<p>Use the shared status messages in Playground and extend the browser journey check.</p>
+<p>files: app/status-message.js, app/status-view.js, tools/status-rule-check.mjs, tools/journey-browser.mjs</p>
+<p>done when: <code>node --test tests/state-rule.test.js</code> passes and the journey browser check covers the Playground note.</p>
+<ul>
+<li>[ ] A5 T01: trace panel parity evidence</li>
+</ul>
+<p>Compare the trace panel model with the recorded goldens and record what is still open.</p>
+<p>files: src/trace-view.js, tests/trace-goldens.test.js, docs/acceptance-matrix.md</p>
+<p>done when: <code>node --test tests/trace-goldens.test.js</code> passes and acceptance-matrix.md names the panel result.</p>
+<ul>
+<li>[ ] A6 C01: Learn old tracks on learner state</li>
+</ul>
+<p>Make the old track pages use the Learn hub keys and progress ledger.</p>
+<p>files: app/learn-hub.js, tests/learn-hub.test.js, docs/learn-hub.md</p>
+<p>done when: tests prove track checkpoints move into the shared ledger; <code>node --test tests/learn-hub.test.js</code> passes.</p>
+<ul>
+<li>[ ] A7 R04: non-JS execution and fallback evidence</li>
+</ul>
+<p>Check the missing-toolchain fallback end to end against the remote services, with a compile error and a timeout.</p>
+<p>files: tests/execution-local.test.js, docs/language-parity.md, tools/language-content-check.mjs</p>
+<p>done when: a dated evidence line with exact commands is in language-parity.md and <code>node --test tests/language-content.test.js</code> passes.</p>
+<ul>
+<li>[ ] A8 Build and claims gate</li>
+</ul>
+<p>Run the full checks after the adoption cards and update the acceptance matrix.</p>
+<p>files: docs/acceptance-matrix.md, tests/</p>
+<p>done when: <code>npm test</code> and <code>npm run build</code> pass and acceptance-matrix.md matches the tree.</p></div>
+</div></section>
+<footer><div class="wrap">Built by rules_site.py from each project's rules/ folder. Do not edit rules-site/ by hand.</div></footer>
+</body>
+</html>

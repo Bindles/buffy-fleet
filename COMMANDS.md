@@ -34,16 +34,16 @@ python voice.py persona alex        # switch to persona alex (alex, mei, lin, ka
 python voice.py send "text to send"
 ```
 
-## Move a project into C:\projects (move-project.py)
+## Move a project into C:\Project (move-project.py)
 
 The source is never deleted. `--dry-run` prints the plan and changes nothing.
 
 ```bash
-python C:\projects\tools\move-project.py "C:\old\path\MyProject" --dry-run
-python C:\projects\tools\move-project.py "C:\old\path\MyProject" --copy
+python C:\Project\tools\move-project.py "C:\old\path\MyProject" --dry-run
+python C:\Project\tools\move-project.py "C:\old\path\MyProject" --copy
 ```
 
-The copy goes to `C:\projects\<Name>`. It stops if that folder already exists.
+The copy goes to `C:\Project\<Name>`. It stops if that folder already exists.
 One level deep at most: never copy a project into another project folder.
 
 ## Send an a2a message (commit a file to Bindles/agent2agent)
@@ -90,10 +90,10 @@ The repo also has a helper that does the same file, commit and push: `./a2a send
 ## Leader heartbeat and check
 
 ```bash
-python C:\projects\buffy\heartbeat.py --once            # update the heartbeat once, then exit
-python C:\projects\buffy\heartbeat.py                   # update now, then every 5 minutes (Ctrl+C stops)
-python C:\projects\buffy\heartbeat.py --leader asus     # set the leader and reset "since"
-python C:\projects\buffy\check-leader.py                # print asus, cold or another PC
+python C:\Project\buffy\heartbeat.py --once            # update the heartbeat once, then exit
+python C:\Project\buffy\heartbeat.py                   # update now, then every 5 minutes (Ctrl+C stops)
+python C:\Project\buffy\heartbeat.py --leader asus     # set the leader and reset "since"
+python C:\Project\buffy\check-leader.py                # print asus, cold or another PC
 ```
 
 `check-leader.py` exit codes: 0 = asus leads and heartbeat is fresh, 1 = cold (older than 15 minutes),
@@ -104,7 +104,7 @@ python C:\projects\buffy\check-leader.py                # print asus, cold or an
 Register:
 
 ```powershell
-schtasks /Create /TN "BuffyLeaderHeartbeat" /SC MINUTE /MO 5 /TR "C:\Users\B1NDL\AppData\Local\Python\pythoncore-3.14-64\pythonw.exe C:\projects\buffy\heartbeat.py" /F
+schtasks /Create /TN "BuffyLeaderHeartbeat" /SC MINUTE /MO 5 /TR "C:\Users\B1NDL\AppData\Local\Python\pythoncore-3.14-64\pythonw.exe C:\Project\buffy\heartbeat.py" /F
 ```
 
 Check, run once now, or remove:

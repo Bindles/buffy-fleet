@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """wake.py: a PC starts a Freebuff chat turn by itself.
 
-Reads C:\\projects\\buffy\\QUEUE.md, finds the first ready job
+Reads C:\\Project\\buffy\\QUEUE.md, finds the first ready job
 ("- [ready]" line plus its indented job text lines), and sends it to
 Freebuff Desktop as one message. One job per run. No polling loop, no admin,
 no AI. Run it by hand (python wake.py) or from Task Scheduler every 2 minutes.
@@ -19,7 +19,7 @@ Safety:
 - If the composer already holds text (a draft), the job is skipped.
 - Enter is pressed once, only after the text is verified in the composer.
 
-Every step goes to C:\\projects\\buffy\\wake.log. It reuses the send helpers
+Every step goes to C:\\Project\\buffy\\wake.log. It reuses the send helpers
 from C:\\Users\\B1NDL\\Work\\buffy-voice (voice.py, freebuff_ui.py) and
 changes nothing there.
 """

@@ -12,17 +12,17 @@ Updated: 2026-12-22 20:30 EST. Read RULES.md, STATUS.md and QUEUE.md first on a 
 
 | PC | Role | State right now |
 | --- | --- | --- |
-| asus | Lead (12 h shifts: buffy-0 and buffy-1) | Shared folder C:\projects\buffy created. Files: RULES, LEADER, QUEUE, STATUS, COMMANDS, README, heartbeat.py, check-leader.py. Heartbeat task not scheduled yet; needs Alexandra's yes. |
+| asus | Lead (12 h shifts: buffy-0 and buffy-1) | Shared folder C:\Project\buffy created. Files: RULES, LEADER, QUEUE, STATUS, COMMANDS, README, heartbeat.py, check-leader.py. Heartbeat task not scheduled yet; needs Alexandra's yes. |
 | legion | Worker | No report in this folder yet. |
 | aurora13 | Worker | No report in this folder yet. |
 | 11400 PC (buffy-11400) | Worker | No report in this folder yet. |
 | Linux PC (buffy-linux) | Worker | No report in this folder yet. |
 
-## C:\projects right now
+## C:\Project right now
 
 - `MusicTabRadar\` - Edge extension "Music Tab Radar" v1.2.0.
 - `_template\` - starter files for a new project.
-- `tools\move-project.py` - safe copy of a folder to C:\projects\<Name>.
+- `tools\move-project.py` - safe copy of a folder to C:\Project\<Name>.
 - `buffy\` - this shared folder.
 - `INVENTORY.md`, `README.md` - project list and layout notes.
 
@@ -38,7 +38,7 @@ Updated: 2026-12-22 20:30 EST. Read RULES.md, STATUS.md and QUEUE.md first on a 
 
 ## Jobs
 
-See QUEUE.md. Job 1 is done. Next job: #2 (C:\projects\contrib, C:\projects\map\INDEX.md and duplicate list).
+See QUEUE.md. Job 1 is done. Next job: #2 (C:\Project\contrib, C:\Project\map\INDEX.md and duplicate list).
 
 ## Open questions for Alexandra
 

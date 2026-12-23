@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>merge-tracker — rules</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<span class="brand">buffy fleet &middot; rules</span>
+<nav><a href="index.html">Fleet</a><a href="rules.html">Rules</a></nav>
+</div></header>
+<div class="hero"><div class="wrap">
+<div class="crumb"><a href="index.html">&larr; all projects</a> &middot; merge-tracker</div>
+<div class="kicker">Roadmap &middot; merge-tracker</div>
+<h1>merge-tracker</h1>
+<p class="lede">small test and doc hardening for the dashboard, refresh script and GPUI search from README.md and HOW_IT_WORKS.md.</p>
+<div class="stats">
+<div class="stat"><b>0 / 4</b><span>cards landed</span></div>
+<div class="stat"><b>0 / 5 h</b><span>hours done</span></div>
+<div class="stat"><b>4</b><span>cards open</span></div>
+<div class="stat"><b>A1</b><span>current card</span></div>
+</div>
+</div></div>
+<section id="now"><div class="wrap">
+<div class="secno"><b>01</b> &mdash; Now</div>
+<h2>merge-tracker &middot; A1</h2>
+<p class="sub">Top unchecked step: Read rules/RULES.md, README.md &quot;What it measures&quot; and the closed-PR section, and contributions/test_tracker.py.</p>
+<div class="card current">
+<span class="pill current">current card</span>
+<div class="id">A1</div>
+<h3>Closed PR reason and next step tests Add tests for each closed-PR reason mapping and its short quote and next step.</h3>
+<p class="goal">Read <code>rules/RULES.md</code> and <code>rules/TASKS.md</code> first.</p>
+<ul class="steps"><li class="next">Read rules/RULES.md, README.md &quot;What it measures&quot; and the closed-PR section, and contributions/test_tracker.py.</li><li>List every closed-PR reason and its next step from README.md.</li><li>Add one fake-API test per reason in contributions/test_tracker.py.</li><li>Check each test sees the expected reason, short quote and next step in the output data.</li><li>Run `cd contributions &amp;&amp; python3 test_tracker.py`.</li><li>Update README.md if a reason or next step text changed.</li><li>Tick this card A1 in rules/ROADMAP.md.</li><li>Move card A2 steps into rules/TASKS.md.</li></ul>
+<div class="meta"><b>files:</b> contributions/refresh.py, contributions/test_tracker.py<br><b>done when:</b> `cd contributions &amp;&amp; python3 test_tracker.py` passes with a case for every reason in the README table.</div>
+<div class="progress"><i style="width:0%"></i></div>
+<div class="meta" style="margin-top:10px">steps 0 / 8 done</div>
+</div>
+</div></section>
+<section id="open"><div class="wrap">
+<div class="secno"><b>02</b> &mdash; Open cards</div>
+<h2>4 cards still open.</h2>
+<p class="sub">One card at a time. The highlighted card is the one in rules/TASKS.md now.</p>
+<div class="grid"><article class="card current" id="card-A1">
+<span class="pill current">current card</span>
+<div class="id">A1</div>
+<h3>Closed PR reason and next step tests Add tests for each closed-PR reason mapping and its short quote and next step.</h3>
+
+<div class="meta"><b>files:</b> contributions/refresh.py, contributions/test_tracker.py<br><b>done when:</b> `cd contributions &amp;&amp; python3 test_tracker.py` passes with a case for every reason in the README table.</div>
+</article><article class="card open" id="card-A2">
+<span class="pill open">open</span>
+<div class="id">A2</div>
+<h3>Shared notification state tests Test that read, snooze and dismiss state merges from the shared state file without dropping another browser&#x27;s change.</h3>
+
+<div class="meta"><b>files:</b> contributions/site/public/index.html, contributions/test_tracker.py<br><b>done when:</b> tests cover read, snooze, dismiss and a merge conflict; `python3 test_tracker.py` passes.</div>
+</article><article class="card open" id="card-A3">
+<span class="pill open">open</span>
+<div class="id">A3</div>
+<h3>GPUI search edge cases Test the trigram index against the prepared scan for short queries, separators, case and non-ASCII text.</h3>
+
+<div class="meta"><b>files:</b> gpui-merge-tracker/src/main.rs<br><b>done when:</b> both paths return the same row positions for every case; `cd gpui-merge-tracker &amp;&amp; cargo test` passes.</div>
+</article><article class="card open" id="card-A4">
+<span class="pill open">open</span>
+<div class="id">A4</div>
+<h3>Config errors and README Give a clear error when author is missing and no `--user` is passed, and keep the README commands true.</h3>
+
+<div class="meta"><b>files:</b> contributions/refresh.py, contributions/test_tracker.py, README.md<br><b>done when:</b> a test covers the missing author error and the README test commands run clean.</div>
+</article></div>
+</div></section>
+<section id="tasks"><div class="wrap">
+<div class="secno"><b>04</b> &mdash; rules/TASKS.md</div>
+<h2>The short list.</h2>
+<div class="doc"><p>Now: A1 Closed PR reason and next step tests</p>
+<ul>
+<li>[ ] Read rules/RULES.md, README.md &quot;What it measures&quot; and the closed-PR section, and contributions/test_tracker.py.</li>
+<li>[ ] List every closed-PR reason and its next step from README.md.</li>
+<li>[ ] Add one fake-API test per reason in contributions/test_tracker.py.</li>
+<li>[ ] Check each test sees the expected reason, short quote and next step in the output data.</li>
+<li>[ ] Run <code>cd contributions &amp;&amp; python3 test_tracker.py</code>.</li>
+<li>[ ] Update README.md if a reason or next step text changed.</li>
+<li>[ ] Tick this card A1 in rules/ROADMAP.md.</li>
+<li>[ ] Move card A2 steps into rules/TASKS.md.</li>
+</ul></div>
+</div></section>
+<section id="rules"><div class="wrap">
+<div class="secno"><b>05</b> &mdash; rules/RULES.md</div>
+<h2>How agents work here.</h2>
+<div class="doc"><h1>Rules for merge-tracker</h1>
+<p>The spec is README.md, HOW_IT_WORKS.md and PERFORMANCE.md.</p>
+<ul>
+<li>Freecode first for work. Freebuff for planning, review and merges.</li>
+<li>Read rules/RULES.md and rules/TASKS.md first. Open ROADMAP.md only when a card ends.</li>
+<li>Do the top unchecked step in rules/TASKS.md, then tick it.</li>
+<li>Tests before commit. Checks: <code>cd contributions &amp;&amp; python3 test_tracker.py</code> and <code>cd gpui-merge-tracker &amp;&amp; cargo test</code>.</li>
+<li>Tests use a fake API and temp files. No network and no real GitHub token in tests.</li>
+<li>Small commits. No server and no database; the data stays in the repo.</li>
+<li>Do not invent scope. Ask when unsure.</li>
+<li>When a card&#x27;s acceptance tests pass, tick the card in ROADMAP.md and move the next card&#x27;s steps into TASKS.md.</li>
+</ul></div>
+</div></section>
+<section id="roadmap"><div class="wrap">
+<div class="secno"><b>06</b> &mdash; rules/ROADMAP.md</div>
+<h2>The full roadmap.</h2>
+<div class="doc"><h1>Roadmap: merge-tracker</h1>
+<p>Goal: small test and doc hardening for the dashboard, refresh script and GPUI search from README.md and HOW_IT_WORKS.md.</p>
+<p>Hours: 0 of 5 done</p>
+<h2>Cards</h2>
+<ul>
+<li>[ ] A1 Closed PR reason and next step tests</li>
+</ul>
+<p>Add tests for each closed-PR reason mapping and its short quote and next step.</p>
+<p>files: contributions/refresh.py, contributions/test_tracker.py</p>
+<p>done when: <code>cd contributions &amp;&amp; python3 test_tracker.py</code> passes with a case for every reason in the README table.</p>
+<ul>
+<li>[ ] A2 Shared notification state tests</li>
+</ul>
+<p>Test that read, snooze and dismiss state merges from the shared state file without dropping another browser&#x27;s change.</p>
+<p>files: contributions/site/public/index.html, contributions/test_tracker.py</p>
+<p>done when: tests cover read, snooze, dismiss and a merge conflict; <code>python3 test_tracker.py</code> passes.</p>
+<ul>
+<li>[ ] A3 GPUI search edge cases</li>
+</ul>
+<p>Test the trigram index against the prepared scan for short queries, separators, case and non-ASCII text.</p>
+<p>files: gpui-merge-tracker/src/main.rs</p>
+<p>done when: both paths return the same row positions for every case; <code>cd gpui-merge-tracker &amp;&amp; cargo test</code> passes.</p>
+<ul>
+<li>[ ] A4 Config errors and README</li>
+</ul>
+<p>Give a clear error when author is missing and no <code>--user</code> is passed, and keep the README commands true.</p>
+<p>files: contributions/refresh.py, contributions/test_tracker.py, README.md</p>
+<p>done when: a test covers the missing author error and the README test commands run clean.</p></div>
+</div></section>
+<footer><div class="wrap">Built by rules_site.py from each project's rules/ folder. Do not edit rules-site/ by hand.</div></footer>
+</body>
+</html>
