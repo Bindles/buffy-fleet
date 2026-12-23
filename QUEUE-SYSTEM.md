@@ -57,7 +57,7 @@ The fleet job queue is one file, `jobs.json`, plus a small runner, `queue_run.py
 ## Limits
 
 - At most 1 `open_source` job running across the fleet.
-- At most 2 freecode runs at a time (all running jobs).
+- At most 3 freecode runs at a time (all running jobs).
 - Night mode: when `NIGHT.md` has `night mode: on` or `STATE.json` has `"night_mode": true`, only `night_project` jobs may start. Everything else waits.
 
 ## Commands
