@@ -17,6 +17,7 @@ Usage:
   python queue_run.py start <id> [--owner asus]
   python queue_run.py finish <id> --result "branch / PR link"
   python queue_run.py fail <id> --result "error text"
+  python queue_run.py block <id> --result "reason"
   python queue_run.py status
 
 Options: --dir DIR (queue folder, default: folder of this script)
@@ -444,6 +445,30 @@ def cmd_fail(args):
     return close_job(args, "failed")
 
 
+def cmd_block(args):
+    data = load_jobs(args.dir)
+    job = find_job(data, args.id)
+    if not job:
+        print("error: job %s not found" % args.id)
+        return 1
+    if job.get("state") not in ("open", "running"):
+        print("error: job %s is %s, not open or running" % (args.id, job.get("state")))
+        return 1
+    job["state"] = "blocked"
+    job["finished"] = now_iso()
+    if args.result is not None:
+        job["result"] = args.result.strip()
+    if args.notes is not None:
+        job["notes"] = args.notes.strip()
+    data["updated"] = now_iso()
+    save_jobs(data, args.dir)
+    write_queue_md(data, args.dir)
+    print("queue: %s blocked" % args.id)
+    if args.no_git:
+        return 0
+    return commit_and_push("queue: block %s" % args.id, args.dir, push=not args.no_push)
+
+
 def cmd_status(args):
     data = load_jobs(args.dir)
     jobs = data["jobs"]
@@ -516,6 +541,12 @@ def main(argv=None):
     p_fail.add_argument("--result", default=None)
     p_fail.add_argument("--notes", default=None)
     p_fail.set_defaults(func=cmd_fail)
+
+    p_block = sub.add_parser("block", help="mark an open or running job blocked")
+    p_block.add_argument("id")
+    p_block.add_argument("--result", default=None)
+    p_block.add_argument("--notes", default=None)
+    p_block.set_defaults(func=cmd_block)
 
     p_status = sub.add_parser("status", help="show caps, night mode and next job")
     p_status.set_defaults(func=cmd_status)

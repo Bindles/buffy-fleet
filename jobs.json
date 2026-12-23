@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T02:04:36+00:00",
+  "updated": "2026-12-22T22:29:18-05:00",
   "jobs": [
     {
       "id": "j-1",
@@ -36,12 +36,12 @@
       "project": "buffy",
       "kind": "infra",
       "prompt": "Build a local web viewer at http://127.0.0.1:8790 that lists project cards, with no tree.",
-      "state": "open",
+      "state": "done",
       "added": "2026-12-22T00:00:00-05:00",
-      "started": "",
-      "finished": "",
-      "owner": "",
-      "result": "",
+      "started": "2026-12-22T22:29:16-05:00",
+      "finished": "2026-12-22T22:29:16-05:00",
+      "owner": "asus",
+      "result": "done: web viewer at http://127.0.0.1:8790 answers HTTP 200 (no tree)",
       "notes": "From shared queue job 3 (Alexandra, 2026-12-22)."
     },
     {
@@ -64,12 +64,12 @@
       "project": "buffy",
       "kind": "infra",
       "prompt": "Install the freecode CLI on the ASUS. Use the backup steps in USAGE.md section 2.",
-      "state": "open",
+      "state": "done",
       "added": "2026-12-22T00:00:00-05:00",
-      "started": "",
-      "finished": "",
-      "owner": "",
-      "result": "",
+      "started": "2026-12-22T22:29:16-05:00",
+      "finished": "2026-12-22T22:29:16-05:00",
+      "owner": "asus",
+      "result": "done: freecode CLI is on PATH on the ASUS; left alone",
       "notes": "From shared queue job 5 (Alexandra, 2026-12-22)."
     },
     {
@@ -78,12 +78,12 @@
       "project": "ARTEX",
       "kind": "open_source",
       "prompt": "Address the CodeRabbit review comments on ARTEX pull requests #1627 and #1580.",
-      "state": "open",
+      "state": "blocked",
       "added": "2026-12-22T00:00:00-05:00",
       "started": "",
-      "finished": "",
+      "finished": "2026-12-22T22:29:17-05:00",
       "owner": "",
-      "result": "",
+      "result": "blocked: job lists PRs #1627 and #1580, but STATUS-asus.md lists open ARTEX PRs #2020 and #2021; PR numbers could not be confirmed",
       "notes": "From shared queue job 6 (Alexandra, 2026-12-22)."
     },
     {
@@ -113,6 +113,90 @@
       "owner": "",
       "result": "",
       "notes": "From shared queue job 8 (Alexandra, 2026-12-22)."
+    },
+    {
+      "id": "j-9",
+      "title": "One live view that shows everything at once",
+      "project": "buffy",
+      "kind": "infra",
+      "prompt": "Build one live view that shows everything going on at once: all boxes, chats, jobs, PRs and queues on one live screen. The view build is already running in another chat; this job tracks it. Report the view URL, status and open gaps.",
+      "state": "open",
+      "added": "2026-12-22T22:29:17-05:00",
+      "started": "",
+      "finished": "",
+      "owner": "asus",
+      "result": "",
+      "notes": "Urgent; from TASKS.md (Nick, 2026-12-22) and Alexandra chat 2026-12-23. Owner asus."
+    },
+    {
+      "id": "j-10",
+      "title": "Buffy-0 and Buffy-1 driving buffdeck fast and efficiently",
+      "project": "buffy",
+      "kind": "infra",
+      "prompt": "Make Buffy-0 and Buffy-1 drive buffdeck fast and efficiently, after agentview steps 8 to 12 and the drive test pass. Report the steps done, test results and push/tag status.",
+      "state": "open",
+      "added": "2026-12-22T22:29:17-05:00",
+      "started": "",
+      "finished": "",
+      "owner": "asus",
+      "result": "",
+      "notes": "Urgent; from TASKS.md (Nick, 2026-12-22). Owner asus."
+    },
+    {
+      "id": "j-11",
+      "title": "buffy-legion: Node LTS, freecode CLI, login and report",
+      "project": "buffy",
+      "kind": "infra",
+      "prompt": "On buffy-legion install Node LTS, then install the freecode CLI from bindlez/freecode-cli-backup, then log in, then report versions, login state and any blockers.",
+      "state": "open",
+      "added": "2026-12-22T22:29:17-05:00",
+      "started": "",
+      "finished": "",
+      "owner": "legion",
+      "result": "",
+      "notes": "Target PC: buffy-legion. From TASKS.md Next."
+    },
+    {
+      "id": "j-12",
+      "title": "itsdangerous: test, push fix/429-reject-max-age and open PR",
+      "project": "C:\\projects\\tools\\freecode-batch\\itsdangerous",
+      "kind": "open_source",
+      "prompt": "In C:\\projects\\tools\\freecode-batch\\itsdangerous, branch fix/429-reject-max-age commit 986c132: check the tests pass and the diff is clean, push the branch to the Bindles fork, and open one focused PR to upstream (bug, change, test results, link the issue). Report the PR link, branch, commit and test results.",
+      "state": "open",
+      "added": "2026-12-22T22:29:17-05:00",
+      "started": "",
+      "finished": "",
+      "owner": "asus",
+      "result": "",
+      "notes": "Batch fix; one open_source job at a time. Next open_source job follows when this one finishes."
+    },
+    {
+      "id": "j-13",
+      "title": "click: test, push fix/3915-powershell-completion-paths and open PR",
+      "project": "C:\\projects\\tools\\freecode-batch\\click",
+      "kind": "open_source",
+      "prompt": "In C:\\projects\\tools\\freecode-batch\\click, branch fix/3915-powershell-completion-paths commit ecbc569: check the tests pass and the diff is clean, push the branch to the Bindles fork, and open one focused PR to upstream (bug, change, test results, link the issue). Report the PR link, branch, commit and test results.",
+      "state": "open",
+      "added": "2026-12-22T22:29:17-05:00",
+      "started": "",
+      "finished": "",
+      "owner": "asus",
+      "result": "",
+      "notes": "Batch fix; one open_source job at a time. Next open_source job follows when this one finishes."
+    },
+    {
+      "id": "j-14",
+      "title": "jsonwebtoken: apply saved patch, commit, test and open PR",
+      "project": "C:\\projects\\tools\\freecode-batch\\jsonwebtoken",
+      "kind": "open_source",
+      "prompt": "In C:\\projects\\tools\\freecode-batch\\jsonwebtoken, apply the saved patch in C:\\projects\\tools\\freecode-batch\\saved\\jsonwebtoken (uncommitted.patch), commit it on a focused branch, run the tests, push to the Bindles fork, and open one focused PR to upstream (bug, change, test results, link the issue). Report the PR link, branch, commit and test results.",
+      "state": "open",
+      "added": "2026-12-22T22:29:18-05:00",
+      "started": "",
+      "finished": "",
+      "owner": "asus",
+      "result": "",
+      "notes": "Batch fix; one open_source job at a time."
     }
   ]
 }
