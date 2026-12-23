@@ -3,10 +3,11 @@
 Written by sync.ps1. Do not edit by hand; the next sync overwrites it.
 
 - machine: asus
-- local time: 2026-12-22T22:47:20-05:00
+- local time: 2026-12-22T22:52:20-05:00
 - heartbeat: 2026-12-22T20:29:13-05:00
 - current job: j-2
 - open PRs:
+  - https://github.com/atuinsh/atuin/pull/5048
   - https://github.com/clap-rs/clap/pull/6626
   - https://github.com/opf/openproject/pull/28134
   - https://github.com/sidekiq/sidekiq/pull/7142
@@ -26,4 +27,3 @@ Written by sync.ps1. Do not edit by hand; the next sync overwrites it.
   - https://github.com/MaxBittker/rs-sdk/pull/143
   - https://github.com/MaxBittker/rs-sdk/pull/142
   - https://github.com/MaxBittker/rs-sdk/pull/141
-  - https://github.com/BaaRai/ARTEX/pull/2021
