@@ -15,7 +15,7 @@ One copy for the whole fleet. Every box syncs this repo (sync.ps1 / sync.sh ever
 ## 3. Limits
 - The freecode account has a cap on concurrent runs. Five windows at once hit it ("All runs are busy").
 - How many to open: start one run in one window. Add a second, a third and so on until a new one says "All runs are busy". That number is your cap for now. Keep that many running, and the moment one finishes send the next issue into that window. Never flood past the cap.
-- Open source pace (Nick, 22:20 ET): slow down. One open source job at a time across the fleet, and no new one starts until it is finished and its PR is checked. No big batches. The rest of the work time goes to Nick's projects.
+- Open source (Nick, 22:28 ET): no NEW open source work is added. No new issues, repos or jobs are picked. Only fixes already in flight may be finished through to a PR (the itsdangerous and click commits, the jsonwebtoken patch, PRs already open). One job at a time. The rest of the work time goes to Nick's projects.
 
 ## 4. Accounts and limits
 - Never switch GitHub accounts or tokens to get around a rate limit. Wait it out.
