@@ -1,6 +1,6 @@
 # Open source contribution rules
 
-0. Check the repo's AI policy before picking an issue. Read CONTRIBUTING and any AI policy. Skip any repo that forbids, discourages or auto-closes AI-generated PRs (pallets is one). Never hide that a change is AI-assisted.
+0. Check the repo's AI policy before picking an issue. Read CONTRIBUTING and any AI policy. Skip any repo that forbids, discourages or auto-closes AI-generated PRs (pallets is one). Do not add an AI disclosure line to PRs unless the repo asks for one. Never say a change is not AI-assisted.
 1. One issue, one branch, one PR. Never stack PRs.
 2. Finish before moving on: no new issue while a previous one is not polished and PR-ready.
 3. Polish before push: re-read your whole diff, smallest correct fix, match repo style, no stray files or debug output, update docs/CHANGELOG if the repo expects it.
