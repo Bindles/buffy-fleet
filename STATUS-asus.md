@@ -3,10 +3,11 @@
 Written by sync.ps1. Do not edit by hand; the next sync overwrites it.
 
 - machine: asus
-- local time: 2026-12-22T21:27:21-05:00
+- local time: 2026-12-22T21:32:21-05:00
 - heartbeat: 2026-12-22T20:29:13-05:00
 - current job: #2.
 - open PRs:
+  - https://github.com/ouch-org/ouch/pull/1158
   - https://github.com/crossterm-rs/crossterm/pull/1242
   - https://github.com/gitbutlerapp/gitbutler/pull/17675
   - https://github.com/eza-community/eza/pull/2021
@@ -26,4 +27,3 @@ Written by sync.ps1. Do not edit by hand; the next sync overwrites it.
   - https://github.com/jpechaves/steam_api/pull/273
   - https://github.com/jpechaves/steam_api/pull/272
   - https://github.com/rails/rails/pull/60877
-  - https://github.com/rails/rails/pull/60876
