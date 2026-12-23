@@ -13,7 +13,8 @@ One copy for the whole fleet. Every box syncs this repo (sync.ps1 / sync.sh ever
 - A cloud Freebuff chat runs on a Linux VM, not on the PC. It cannot install anything or see files on the PC. Install work must run in a local project chat on that PC.
 
 ## 3. Limits
-- The freecode account has a cap on concurrent runs. Five windows at once hit it ("All runs are busy"). Run a flow: start what fits, and when a run finishes send the next issue into that window.
+- The freecode account has a cap on concurrent runs. Five windows at once hit it ("All runs are busy").
+- How many to open: start one run in one window. Add a second, a third and so on until a new one says "All runs are busy". That number is your cap for now. Keep that many running, and the moment one finishes send the next issue into that window. Never flood past the cap.
 - Freebuff open source work: at most 2 chat slots at once on the ASUS. The rest of the slots are for fleet and system work.
 
 ## 4. Accounts and limits
