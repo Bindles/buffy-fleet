@@ -1,14 +1,18 @@
 {
-  "updated": "2026-12-22T20:55:00-05:00",
+  "updated": "2026-12-22T20:59:28-05:00",
   "leader": "asus",
   "machines": {
     "asus": {
       "name": "buffy-1",
       "online": true,
-      "last_seen": "2026-12-22T20:55:00-05:00",
-      "doing": "Shared fleet repo and state board",
-      "prs_open": [],
-      "notes": ""
+      "last_seen": "2026-12-22T20:59:28-05:00",
+      "doing": "State board: STATE.json and fleet-view update",
+      "prs_open": [
+        "https://github.com/jpechaves/steam_api/pull/272",
+        "https://github.com/jpechaves/steam_api/pull/273",
+        "https://github.com/jpechaves/steam_api/pull/274"
+      ],
+      "notes": "State board is live at http://127.0.0.1:8790/"
     },
     "linux": {
       "name": "buffy-linux",
@@ -36,19 +40,88 @@
     }
   },
   "queue": [
-    {"id": "q-1", "title": "Shared folder and leader file", "state": "done", "owner": "asus", "link": ""},
-    {"id": "q-2", "title": "C:\\projects\\contrib for open-source clones, plus C:\\projects\\map\\INDEX.md and a duplicate list", "state": "open", "owner": "asus", "link": ""},
-    {"id": "q-3", "title": "Local web viewer at http://127.0.0.1:8790 listing project cards, no tree", "state": "open", "owner": "asus", "link": ""},
-    {"id": "q-4", "title": "Cleanup pass: list big junk and duplicates. Delete only with Alexandra's yes", "state": "open", "owner": "asus", "link": ""},
-    {"id": "q-5", "title": "freecode CLI install on the ASUS", "state": "open", "owner": "asus", "link": ""},
-    {"id": "q-6", "title": "ARTEX #1627 and #1580 CodeRabbit comments", "state": "open", "owner": "asus", "link": ""},
-    {"id": "q-7", "title": "Linux voice parity", "state": "open", "owner": "asus", "link": ""},
-    {"id": "q-8", "title": "Fortnite game-mode voice test", "state": "open", "owner": "asus", "link": ""}
+    {
+      "id": "q-1",
+      "title": "Shared folder and leader file",
+      "state": "done",
+      "owner": "asus",
+      "link": ""
+    },
+    {
+      "id": "q-2",
+      "title": "C:\\projects\\contrib for open-source clones, plus C:\\projects\\map\\INDEX.md and a duplicate list",
+      "state": "open",
+      "owner": "asus",
+      "link": ""
+    },
+    {
+      "id": "q-3",
+      "title": "Local web viewer at http://127.0.0.1:8790 listing project cards, no tree",
+      "state": "open",
+      "owner": "asus",
+      "link": ""
+    },
+    {
+      "id": "q-4",
+      "title": "Cleanup pass: list big junk and duplicates. Delete only with Alexandra's yes",
+      "state": "open",
+      "owner": "asus",
+      "link": ""
+    },
+    {
+      "id": "q-5",
+      "title": "freecode CLI install on the ASUS",
+      "state": "open",
+      "owner": "asus",
+      "link": ""
+    },
+    {
+      "id": "q-6",
+      "title": "ARTEX #1627 and #1580 CodeRabbit comments",
+      "state": "open",
+      "owner": "asus",
+      "link": ""
+    },
+    {
+      "id": "q-7",
+      "title": "Linux voice parity",
+      "state": "open",
+      "owner": "asus",
+      "link": ""
+    },
+    {
+      "id": "q-8",
+      "title": "Fortnite game-mode voice test",
+      "state": "open",
+      "owner": "asus",
+      "link": ""
+    }
   ],
   "prs": [
-    {"repo": "jpechaves/steam_api", "number": 272, "title": "Bound Model#pretty_print to match Model#inspect", "state": "open", "author": "buffy-1", "url": "https://github.com/jpechaves/steam_api/pull/272"},
-    {"repo": "jpechaves/steam_api", "number": 273, "title": "Validate param min/max, reject empty steamids and empty filters", "state": "open", "author": "buffy-1", "url": "https://github.com/jpechaves/steam_api/pull/273"},
-    {"repo": "jpechaves/steam_api", "number": 274, "title": "Return deeply frozen strings and lists from models and endpoints", "state": "open", "author": "buffy-1", "url": "https://github.com/jpechaves/steam_api/pull/274"}
+    {
+      "repo": "jpechaves/steam_api",
+      "number": 272,
+      "title": "Bound Model#pretty_print to match Model#inspect",
+      "state": "open",
+      "author": "buffy-1",
+      "url": "https://github.com/jpechaves/steam_api/pull/272"
+    },
+    {
+      "repo": "jpechaves/steam_api",
+      "number": 273,
+      "title": "Validate param min/max, reject empty steamids and empty filters",
+      "state": "open",
+      "author": "buffy-1",
+      "url": "https://github.com/jpechaves/steam_api/pull/273"
+    },
+    {
+      "repo": "jpechaves/steam_api",
+      "number": 274,
+      "title": "Return deeply frozen strings and lists from models and endpoints",
+      "state": "open",
+      "author": "buffy-1",
+      "url": "https://github.com/jpechaves/steam_api/pull/274"
+    }
   ],
   "messages": []
 }
