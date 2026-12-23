@@ -3,7 +3,7 @@
 Written by sync.ps1. Do not edit by hand; the next sync overwrites it.
 
 - machine: asus
-- local time: 2026-12-23T07:12:20-05:00
+- local time: 2026-12-23T07:17:20-05:00
 - heartbeat: 2026-12-22T20:29:13-05:00
 - current job: j-2
 - open PRs:
@@ -14,7 +14,6 @@ Written by sync.ps1. Do not edit by hand; the next sync overwrites it.
   - https://github.com/Bindles/iron/pull/3
   - https://github.com/Bindles/buffdeck/pull/1
   - https://github.com/atuinsh/atuin/pull/5048
-  - https://github.com/clap-rs/clap/pull/6626
   - https://github.com/opf/openproject/pull/28134
   - https://github.com/sidekiq/sidekiq/pull/7142
   - https://github.com/gitui-org/gitui/pull/3077
@@ -27,3 +26,4 @@ Written by sync.ps1. Do not edit by hand; the next sync overwrites it.
   - https://github.com/gitbutlerapp/gitbutler/pull/17675
   - https://github.com/eza-community/eza/pull/2021
   - https://github.com/sinatra/sinatra/pull/2222
+  - https://github.com/meilisearch/meilisearch-ruby/pull/737
