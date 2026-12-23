@@ -1,0 +1,14 @@
+# Runtime logs and scratch files
+wake.log
+*.log
+*.tmp
+*.bak
+*~
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# Scratch area
+scratch/
+.tmp/
