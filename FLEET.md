@@ -22,6 +22,7 @@ buffy/
   STATUS.md     where each PC and job stands right now
   LEADER.md     which PC leads and the heartbeat time
   COMMANDS.md   exact commands (voice.py, move-project.py, a2a, heartbeat)
+  WAKE-PLAN.md  current wake plan (wake-on-LAN in buffdeck, tool lists, per-PC state)
   contrib/      cloned open source repos, one folder per repo: contrib/<repo>
   map/          repo map and index files
   plans/        plans and briefs
