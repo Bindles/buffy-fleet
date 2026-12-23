@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T22:29:18-05:00",
+  "updated": "2026-12-22T22:46:49-05:00",
   "jobs": [
     {
       "id": "j-1",
@@ -197,6 +197,90 @@
       "owner": "asus",
       "result": "",
       "notes": "Batch fix; one open_source job at a time."
+    },
+    {
+      "id": "j-15",
+      "title": "buffdeck night card",
+      "project": "C:\\Users\\B1NDL\\OneDrive\\Documents\\ChatGPT\\buffdeck",
+      "kind": "night_project",
+      "prompt": "Read rules/RULES.md and rules/TASKS.md in this folder. Do the top unchecked step in rules/TASKS.md and tick it. When the card is done, tick the card in rules/ROADMAP.md and move the next card into rules/TASKS.md.",
+      "state": "open",
+      "added": "2026-12-22T22:46:48-05:00",
+      "started": "",
+      "finished": "",
+      "owner": "asus",
+      "result": "",
+      "notes": "Night project on ASUS; rules/ commit d467176 on branch rules/night-project."
+    },
+    {
+      "id": "j-16",
+      "title": "Codefield night card",
+      "project": "C:\\Users\\B1NDL\\OneDrive\\Documents\\ChatGPT\\Codepg\\Codefield-Current",
+      "kind": "night_project",
+      "prompt": "Read rules/RULES.md and rules/TASKS.md in this folder. Do the top unchecked step in rules/TASKS.md and tick it. When the card is done, tick the card in rules/ROADMAP.md and move the next card into rules/TASKS.md.",
+      "state": "open",
+      "added": "2026-12-22T22:46:48-05:00",
+      "started": "",
+      "finished": "",
+      "owner": "asus",
+      "result": "",
+      "notes": "Night project on ASUS; rules/ commit 2c2b59d on branch rules/night-project."
+    },
+    {
+      "id": "j-17",
+      "title": "projmap night card",
+      "project": "C:\\Users\\B1NDL\\OneDrive\\Documents\\ChatGPT\\buffdeck\\projmap-win",
+      "kind": "night_project",
+      "prompt": "Read rules/RULES.md and rules/TASKS.md in this folder. Do the top unchecked step in rules/TASKS.md and tick it. When the card is done, tick the card in rules/ROADMAP.md and move the next card into rules/TASKS.md.",
+      "state": "open",
+      "added": "2026-12-22T22:46:49-05:00",
+      "started": "",
+      "finished": "",
+      "owner": "asus",
+      "result": "",
+      "notes": "Night project on ASUS (inside buffdeck repo); rules/ commit d467176 on branch rules/night-project."
+    },
+    {
+      "id": "j-18",
+      "title": "orbit night card",
+      "project": "C:\\Users\\B1NDL\\OneDrive\\Documents\\ChatGPT\\orbit",
+      "kind": "night_project",
+      "prompt": "Read rules/RULES.md and rules/TASKS.md in this folder. Do the top unchecked step in rules/TASKS.md and tick it. When the card is done, tick the card in rules/ROADMAP.md and move the next card into rules/TASKS.md.",
+      "state": "open",
+      "added": "2026-12-22T22:46:49-05:00",
+      "started": "",
+      "finished": "",
+      "owner": "asus",
+      "result": "",
+      "notes": "Night project on ASUS; rules/ commit ab80824 on branch rules/night-project."
+    },
+    {
+      "id": "j-19",
+      "title": "iron night card",
+      "project": "C:\\Project\\freebuff\\iron-repo",
+      "kind": "night_project",
+      "prompt": "Read rules/RULES.md and rules/TASKS.md in this folder. Do the top unchecked step in rules/TASKS.md and tick it. When the card is done, tick the card in rules/ROADMAP.md and move the next card into rules/TASKS.md.",
+      "state": "open",
+      "added": "2026-12-22T22:46:49-05:00",
+      "started": "",
+      "finished": "",
+      "owner": "asus",
+      "result": "",
+      "notes": "Night project on ASUS; rules/ commit 3009e87 on branch rules/night-project."
+    },
+    {
+      "id": "j-20",
+      "title": "merge-tracker night card",
+      "project": "C:\\Users\\B1NDL\\Work\\merge-tracker",
+      "kind": "night_project",
+      "prompt": "Read rules/RULES.md and rules/TASKS.md in this folder. Do the top unchecked step in rules/TASKS.md and tick it. When the card is done, tick the card in rules/ROADMAP.md and move the next card into rules/TASKS.md.",
+      "state": "open",
+      "added": "2026-12-22T22:46:49-05:00",
+      "started": "",
+      "finished": "",
+      "owner": "asus",
+      "result": "",
+      "notes": "Night project on ASUS; rules/ commit e9b27a8 on branch rules/night-project."
     }
   ]
 }

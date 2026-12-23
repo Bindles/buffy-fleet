@@ -18,6 +18,12 @@ Generated from `jobs.json` by `queue_run.py`. Do not edit the table by hand; edi
 | j-12 | itsdangerous: test, push fix/429-reject-max-age and open PR | open_source | C:\projects\tools\freecode-batch\itsdangerous | open | asus |  |
 | j-13 | click: test, push fix/3915-powershell-completion-paths and open PR | open_source | C:\projects\tools\freecode-batch\click | open | asus |  |
 | j-14 | jsonwebtoken: apply saved patch, commit, test and open PR | open_source | C:\projects\tools\freecode-batch\jsonwebtoken | open | asus |  |
+| j-15 | buffdeck night card | night_project | C:\Users\B1NDL\OneDrive\Documents\ChatGPT\buffdeck | open | asus |  |
+| j-16 | Codefield night card | night_project | C:\Users\B1NDL\OneDrive\Documents\ChatGPT\Codepg\Codefield-Current | open | asus |  |
+| j-17 | projmap night card | night_project | C:\Users\B1NDL\OneDrive\Documents\ChatGPT\buffdeck\projmap-win | open | asus |  |
+| j-18 | orbit night card | night_project | C:\Users\B1NDL\OneDrive\Documents\ChatGPT\orbit | open | asus |  |
+| j-19 | iron night card | night_project | C:\Project\freebuff\iron-repo | open | asus |  |
+| j-20 | merge-tracker night card | night_project | C:\Users\B1NDL\Work\merge-tracker | open | asus |  |
 
 Next job: j-2
 
