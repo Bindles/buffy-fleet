@@ -3,10 +3,11 @@
 Written by sync.ps1. Do not edit by hand; the next sync overwrites it.
 
 - machine: asus
-- local time: 2026-12-23T10:37:20-05:00
+- local time: 2026-12-23T10:42:21-05:00
 - heartbeat: 2026-12-22T20:29:13-05:00
 - current job: j-2
 - open PRs:
+  - https://github.com/mantiqjs/mantiq/pull/1208
   - https://github.com/nadirizr/json-logic-py/pull/38
   - https://github.com/Bindles/iron/pull/7
   - https://github.com/Bindles/iron/pull/6
@@ -26,4 +27,3 @@ Written by sync.ps1. Do not edit by hand; the next sync overwrites it.
   - https://github.com/gitbutlerapp/gitbutler/pull/17675
   - https://github.com/eza-community/eza/pull/2021
   - https://github.com/sinatra/sinatra/pull/2222
-  - https://github.com/meilisearch/meilisearch-ruby/pull/737
