@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T02:04:34+00:00",
+  "updated": "2026-12-23T02:04:36+00:00",
   "leader": "asus",
   "machines": {
     "asus": {
@@ -33,8 +33,8 @@
     "11400": {
       "name": "buffy-11400",
       "online": true,
-      "last_seen": "2026-12-23T02:04:34+00:00",
-      "doing": "",
+      "last_seen": "2026-12-23T02:04:36+00:00",
+      "doing": "online; checking a2a and fleet files; next open source task",
       "prs_open": [],
       "notes": ""
     }
