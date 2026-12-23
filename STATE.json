@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T20:59:31-05:00",
+  "updated": "2026-12-23T02:04:34+00:00",
   "leader": "asus",
   "machines": {
     "asus": {
@@ -32,8 +32,8 @@
     },
     "11400": {
       "name": "buffy-11400",
-      "online": false,
-      "last_seen": "",
+      "online": true,
+      "last_seen": "2026-12-23T02:04:34+00:00",
       "doing": "",
       "prs_open": [],
       "notes": ""
