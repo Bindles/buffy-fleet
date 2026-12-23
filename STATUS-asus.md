@@ -3,10 +3,11 @@
 Written by sync.ps1. Do not edit by hand; the next sync overwrites it.
 
 - machine: asus
-- local time: 2026-12-22T22:02:21-05:00
+- local time: 2026-12-22T22:07:21-05:00
 - heartbeat: 2026-12-22T20:29:13-05:00
 - current job: #2.
 - open PRs:
+  - https://github.com/sharkdp/bat/pull/4309
   - https://github.com/dandavison/delta/pull/2479
   - https://github.com/discourse/discourse/pull/48403
   - https://github.com/ClementTsang/bottom/pull/2386
@@ -26,4 +27,3 @@ Written by sync.ps1. Do not edit by hand; the next sync overwrites it.
   - https://github.com/erkamyaman/rust-anything/pull/2900
   - https://github.com/erkamyaman/rust-anything/pull/2899
   - https://github.com/rails/rails/pull/60878
-  - https://github.com/jpechaves/steam_api/pull/274
