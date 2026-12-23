@@ -28,4 +28,4 @@ freecode "<prompt>"
 
 - `cd` opens the project folder under `C:\projects` (or the full path when `project` is a path).
 - `freecode "<prompt>"` starts freecode with the job's `prompt` text.
-- The runner only starts a job when a slot is free: at most 1 `open_source` job running across the fleet, at most 2 freecode runs at a time, and with night mode on (`NIGHT.md` or `STATE.json`) only `night_project` jobs.
+- The runner only starts a job when a slot is free: at most 1 `open_source` job running across the fleet, at most 3 freecode runs at a time, and with night mode on (`NIGHT.md` or `STATE.json`) only `night_project` jobs.

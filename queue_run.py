@@ -5,7 +5,7 @@ Plain Python, stdlib only. Same style as fleet_state.py.
 
 Caps (measured fleet limits):
 - At most 1 open_source job running across the fleet.
-- At most 2 freecode runs (all running jobs) at a time.
+- At most 3 freecode runs (all running jobs) at a time.
 
 Night mode: when NIGHT.md or STATE.json says night mode is on, only
 night_project jobs may run.
@@ -37,7 +37,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 KINDS = ("open_source", "night_project", "infra")
 STATES = ("open", "running", "done", "failed", "blocked")
-MAX_RUNNING = 2
+MAX_RUNNING = 3
 MAX_OPEN_SOURCE = 1
 DEFAULT_PROJECTS_ROOT = r"C:\projects"
 
