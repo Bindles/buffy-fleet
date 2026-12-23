@@ -40,7 +40,7 @@ function Update-Repo([string]$Label, [string]$Dir, [string]$Url, [string]$PullMo
             New-Item -ItemType Directory -Path $parent -Force | Out-Null
         }
         Write-Host "$Label : cloning $Url -> $Dir"
-        git clone $Url $Dir
+        & git clone $Url $Dir 2>&1 | ForEach-Object { Write-Host $_ }
         if ($LASTEXITCODE -ne 0) {
             Write-Host "error: $Label clone failed. Check the network or the URL."
             return 'failed'
@@ -62,7 +62,7 @@ function Update-Repo([string]$Label, [string]$Dir, [string]$Url, [string]$PullMo
     }
     $before = git -C $Dir rev-parse HEAD 2>$null
     Write-Host "$Label : git pull$PullMode"
-    git -C $Dir pull $PullMode
+    & git -C $Dir pull $PullMode 2>&1 | ForEach-Object { Write-Host $_ }
     if ($LASTEXITCODE -ne 0) {
         Write-Host "warning: $Label pull failed in $Dir. Folder left as is."
         return 'failed'
