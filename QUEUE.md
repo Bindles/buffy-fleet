@@ -25,7 +25,7 @@ Generated from `jobs.json` by `queue_run.py`. Do not edit the table by hand; edi
 | j-19 | iron night card | night_project | C:\Project\freebuff\iron-repo | open | asus |  |
 | j-20 | merge-tracker night card | night_project | C:\Users\B1NDL\Work\merge-tracker | open | asus |  |
 | j-21 | ARTEX open PRs: CodeRabbit comments #1627 #1580 | open_source | C:\Project\contrib\ARTEX | running | asus |  |
-| j-22 | Research: 5 software ideas we can implement | infra | buffy | open |  |  |
+| j-22 | Research: 5 software ideas we can implement | infra | buffy | running | asus |  |
 | j-23 | Research: 5 game ideas for Godot | infra | buffy | open |  |  |
 
 Next job: j-2
