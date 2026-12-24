@@ -24,6 +24,7 @@ Generated from `jobs.json` by `queue_run.py`. Do not edit the table by hand; edi
 | j-18 | orbit night card | night_project | C:\Users\B1NDL\OneDrive\Documents\ChatGPT\orbit | open | asus |  |
 | j-19 | iron night card | night_project | C:\Project\freebuff\iron-repo | open | asus |  |
 | j-20 | merge-tracker night card | night_project | C:\Users\B1NDL\Work\merge-tracker | open | asus |  |
+| j-21 | ARTEX open PRs: CodeRabbit comments #1627 #1580 | open_source | C:\Project\contrib\ARTEX | open |  |  |
 
 Next job: j-2
 
