@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T20:41:03-05:00",
+  "updated": "2026-12-23T20:41:13-05:00",
   "jobs": [
     {
       "id": "j-1",
@@ -295,6 +295,20 @@
       "owner": "",
       "result": "",
       "notes": "From Alexandra, 2026-12-24; ARTEX clone at C:\\Project\\contrib\\ARTEX (PR branches pr1580 and fork)."
+    },
+    {
+      "id": "j-22",
+      "title": "Research: 5 software ideas we can implement",
+      "project": "buffy",
+      "kind": "infra",
+      "prompt": "You are a researcher. Look at Alexandra's projects and tools (buffdeck, iron, projmap, codefield, merge-tracker, freecode, buffy) and the wider open-source space around them. Find 5 concrete software ideas or features she could implement in a weekend or less, each with: the gap, who needs it, the smallest version that works, what already exists that solves it (name and link), and why hers would be different. Prefer simple and elegant. Do not write code. Do not post anywhere. Save the report as a short markdown file in the job's working folder and print the path.",
+      "state": "open",
+      "added": "2026-12-23T20:41:13-05:00",
+      "started": "",
+      "finished": "",
+      "owner": "",
+      "result": "",
+      "notes": "From Alexandra, 2026-12-24; research job, kind infra because research is not an allowed kind."
     }
   ]
 }
