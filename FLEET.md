@@ -1,15 +1,14 @@
 # Buffy fleet folder
 
-Every Buffy PC (asus, linux, legion, 11400) uses the same folder layout and pulls the same system from git, so rules and briefs are identical everywhere.
+Alexandra has 3 PCs: 2 Windows and 1 Linux. Every Buffy PC (asus, legion, linux) uses the same folder layout and pulls the same system from git, so rules and briefs are identical everywhere.
 
 ## Fleet folder path per machine
 
-| PC | Fleet folder | Notes |
-| --- | --- | --- |
-| asus | `C:\Project\buffy` | Lead PC (buffy-0 and buffy-1, 12 h shifts). |
-| linux | `~/projects/buffy` | On Linux. |
-| legion | `~/projects/buffy` | On Linux. |
-| 11400 | `C:\Project\buffy` | On Windows. |
+| PC | OS | Fleet folder | Notes |
+| --- | --- | --- | --- |
+| asus | Windows | `C:\Project\buffy` | Lead PC (buffy-0 and buffy-1, 12 h shifts). |
+| legion = 11400 | Windows | `C:\Project\buffy` | One PC with two names: buffy-legion and buffy-11400 are the same agent. |
+| linux (AW) | Linux | `~/projects/buffy` | Alienware Linux PC, buffy-linux / chicken. |
 
 ## Layout inside the fleet folder
 
