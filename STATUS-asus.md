@@ -3,9 +3,9 @@
 Written by sync.ps1. Do not edit by hand; the next sync overwrites it.
 
 - machine: asus
-- local time: 2026-12-23T20:37:21-05:00
+- local time: 2026-12-23T20:42:21-05:00
 - heartbeat: 2026-12-22T20:29:13-05:00
-- current job: j-2
+- current job: wait (oldest open job j-2 blocked: freecode cap reached (3 running))
 - open PRs:
   - https://github.com/Rumeasiyan/askwell/pull/943
   - https://github.com/cohexa-ai/agent-coherence/pull/904
