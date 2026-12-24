@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T20:41:18-05:00",
+  "updated": "2026-12-23T20:41:19-05:00",
   "jobs": [
     {
       "id": "j-1",
@@ -316,11 +316,11 @@
       "project": "buffy",
       "kind": "infra",
       "prompt": "You are a researcher. Alexandra is making a game in Godot on her Linux PC. Find 5 game ideas or small game spins we could implement with Godot 4 and one agent: each with the hook in one sentence, why it is fun, the smallest playable slice, art and asset needs (free sources only), how long the slice takes, and what already exists that is too close. Prefer small, sharp and finishable. Do not write code. Do not post anywhere. Save the report as a short markdown file in the job's working folder and print the path.",
-      "state": "open",
+      "state": "running",
       "added": "2026-12-23T20:41:14-05:00",
-      "started": "",
+      "started": "2026-12-23T20:41:19-05:00",
       "finished": "",
-      "owner": "",
+      "owner": "asus",
       "result": "",
       "notes": "From Alexandra, 2026-12-24; research job, kind infra because research is not an allowed kind."
     }
