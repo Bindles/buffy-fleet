@@ -3,7 +3,7 @@
 Written by sync.ps1. Do not edit by hand; the next sync overwrites it.
 
 - machine: asus
-- local time: 2026-12-24T04:32:20-05:00
+- local time: 2026-12-24T04:37:20-05:00
 - heartbeat: 2026-12-22T20:29:13-05:00
 - current job: j-2
 - open PRs:
@@ -25,5 +25,5 @@ Written by sync.ps1. Do not edit by hand; the next sync overwrites it.
   - https://github.com/sharkdp/fd/pull/2276
   - https://github.com/dandavison/delta/pull/2479
   - https://github.com/discourse/discourse/pull/48403
-  - https://github.com/crossterm-rs/crossterm/pull/1242
   - https://github.com/eza-community/eza/pull/2021
+  - https://github.com/sinatra/sinatra/pull/2222
