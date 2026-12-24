@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T20:41:14-05:00",
+  "updated": "2026-12-23T20:41:18-05:00",
   "jobs": [
     {
       "id": "j-1",
@@ -288,11 +288,11 @@
       "project": "C:\\Project\\contrib\\ARTEX",
       "kind": "open_source",
       "prompt": "Work on Alexandra's open pull requests only. Start with BaaRai/ARTEX PRs #1627 and #1580: read the newest CodeRabbit comments made after the last pushes. For each one: fix it if it is small and correct, or write the reply saying why it is deferred. Run the narrow Go tests the thread needs. Do not force-push. Do not open issues or new PRs. Show any public reply text before posting. Report: per PR state (green / fixed / blocker), files changed, test result.",
-      "state": "open",
+      "state": "running",
       "added": "2026-12-23T20:41:03-05:00",
-      "started": "",
+      "started": "2026-12-23T20:41:18-05:00",
       "finished": "",
-      "owner": "",
+      "owner": "asus",
       "result": "",
       "notes": "From Alexandra, 2026-12-24; ARTEX clone at C:\\Project\\contrib\\ARTEX (PR branches pr1580 and fork)."
     },
